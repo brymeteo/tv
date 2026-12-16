@@ -7,42 +7,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-1/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T15:55:00.000000Z",
-                "title": "TG 1",
-                "description": "TG 1",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F1%2Ftg-1%2F5.jpg&w=3840&q=75",
-                "channel": "rai-1"
-            },
-            {
-                "start": "2026-12-16T15:55:00.000000Z",
-                "end": "2026-12-16T17:40:00.000000Z",
-                "title": "Vita In Diretta",
-                "description": "Alberto Matano conduce il programma di attualità, cronaca e spettacolo del pomeriggio di Rai 1. Coll...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F1%2Fvita-in-diretta%2F7.jpg&w=3840&q=75",
-                "channel": "rai-1"
-            },
-            {
-                "start": "2026-12-16T17:40:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "L'Eredità",
-                "description": "Il game show di Rai Uno in cui 7 concorrenti si sfidano in diverse prove ad eliminazione, fino ad ar...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F1%2Fl-eredita%2F7.jpg&w=3840&q=75",
-                "channel": "rai-1"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "TG 1",
-                "description": "TELEGIORNALE",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F1%2Ftg-1%2F5.jpg&w=3840&q=75",
-                "channel": "rai-1"
-            },
-            {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T19:35:00.000000Z",
                 "title": "Cinque Minuti",
@@ -160,78 +124,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "La Porta Magica",
-                "description": "Grazie ad Andrea Delogu ed al suo team di coach specializzati in cambiamenti, persone comuni hanno l...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Fla-porta-magica%2F5.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T17:10:00.000000Z",
-                "title": "Rai Parlamento Telegiornale",
-                "description": "Panoramica quotidiana sulle sedute di Camera e Senato. Un'agenda sull'attività parlamentare del gior...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Frai-parlamento-telegiornale%2F5.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T17:10:00.000000Z",
-                "end": "2026-12-16T17:15:00.000000Z",
-                "title": "TG2 L.I.S.",
-                "description": "TG2 L.I.S.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Ftg2-l-i-s%2F3.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T17:15:00.000000Z",
-                "end": "2026-12-16T17:35:00.000000Z",
-                "title": "TG2",
-                "description": "TG2",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Ftg-2%2F5.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T17:35:00.000000Z",
-                "end": "2026-12-16T17:58:00.000000Z",
-                "title": "TG Sport",
-                "description": "A cura di Rai Sport",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Ftg-sport%2F0.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T17:58:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Meteo 2",
-                "description": "Meteo 2",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Fmeteo-2%2F1.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:45:00.000000Z",
-                "title": "Blue Bloods(2010)",
-                "description": "La serie segue le vicende della famiglia Reagan, che da generazioni lavorano come poliziotti presso ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d8c7ce1e246c511cb9ac_b_11_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
-                "start": "2026-12-16T18:45:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "Blue Bloods(2010)",
-                "description": "La serie segue le vicende della famiglia Reagan, che da generazioni lavorano come poliziotti presso ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d8c7ce1e246c511cb9ac_b_11_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-2"
-            },
-            {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T20:00:00.000000Z",
                 "title": "TG2 20.30",
@@ -260,7 +152,7 @@
             },
             {
                 "start": "2026-12-16T23:15:00.000000Z",
-                "end": "2026-12-17T00:59:00.000000Z",
+                "end": "2026-12-17T00:56:00.000000Z",
                 "title": "Ben is back(2018)",
                 "description": "Ben sta cercando di disintossicarsi, il giorno di Natale decide di uscire dalla comunità per passare...",
                 "category": "Categoria non disponibile",
@@ -268,7 +160,7 @@
                 "channel": "rai-2"
             },
             {
-                "start": "2026-12-17T00:59:00.000000Z",
+                "start": "2026-12-17T00:56:00.000000Z",
                 "end": "2026-12-17T01:05:00.000000Z",
                 "title": "Meteo 2",
                 "description": "Meteo 2",
@@ -278,7 +170,7 @@
             },
             {
                 "start": "2026-12-17T01:05:00.000000Z",
-                "end": "2026-12-17T02:45:00.000000Z",
+                "end": "2026-12-17T01:30:00.000000Z",
                 "title": "Skam Italia(2018)",
                 "description": "Alcuni millennial vivono il loro primo amore e scoprono le loro identità emergenti in questo dramma ...",
                 "category": "Categoria non disponibile",
@@ -286,21 +178,39 @@
                 "channel": "rai-2"
             },
             {
-                "start": "2026-12-17T02:45:00.000000Z",
-                "end": "2026-12-17T02:55:00.000000Z",
-                "title": "Zio Gianni(2014)",
-                "description": "Gianni Coletti è un impiegato cinquantenne mite e senza pretese, sposato da venti anni. La sua vita ...",
+                "start": "2026-12-17T01:30:00.000000Z",
+                "end": "2026-12-17T02:05:00.000000Z",
+                "title": "Skam Italia(2019)",
+                "description": "Alcuni millennial vivono il loro primo amore e scoprono le loro identità emergenti in questo dramma ...",
                 "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fqg11ZkLDMwEHj4tEHlSJ3B2qEZp.jpg&w=3840&q=75",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fnk8d3sG4ODp68U1CV0eh12E6Q8W.jpg&w=3840&q=75",
+                "channel": "rai-2"
+            },
+            {
+                "start": "2026-12-17T02:05:00.000000Z",
+                "end": "2026-12-17T02:25:00.000000Z",
+                "title": "Skam Italia(2019)",
+                "description": "Alcuni millennial vivono il loro primo amore e scoprono le loro identità emergenti in questo dramma ...",
+                "category": "Categoria non disponibile",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fnk8d3sG4ODp68U1CV0eh12E6Q8W.jpg&w=3840&q=75",
+                "channel": "rai-2"
+            },
+            {
+                "start": "2026-12-17T02:25:00.000000Z",
+                "end": "2026-12-17T02:55:00.000000Z",
+                "title": "Skam Italia(2019)",
+                "description": "Alcuni millennial vivono il loro primo amore e scoprono le loro identità emergenti in questo dramma ...",
+                "category": "Categoria non disponibile",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fnk8d3sG4ODp68U1CV0eh12E6Q8W.jpg&w=3840&q=75",
                 "channel": "rai-2"
             },
             {
                 "start": "2026-12-17T02:55:00.000000Z",
                 "end": "2026-12-17T03:05:00.000000Z",
                 "title": "Impazienti(2014)",
-                "description": "In un incidente automobilistico di leggera entità vengono coinvolte due persone che, per truffare l'...",
+                "description": "Una manovra improvvisa e crash... Un incidente! Per Alberto e Chicco tutto inizia da lì. Nessuna fer...",
                 "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F699dcc0921453c6f1dff3ca3_b_2_rs_600.jpg&w=3840&q=75",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F2%2Fimpazienti%2F1.jpg&w=3840&q=75",
                 "channel": "rai-2"
             },
             {
@@ -339,42 +249,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "TG3",
-                "description": "TG3",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F3%2Ftg-3%2F5.jpg&w=3840&q=75",
-                "channel": "rai-3"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T18:51:00.000000Z",
-                "title": "TG Regione",
-                "description": "TG Regione",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F3%2Ftg-regione%2F1.png&w=3840&q=75",
-                "channel": "rai-3"
-            },
-            {
-                "start": "2026-12-16T18:51:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "TG Regione Meteo",
-                "description": "TG Regione Meteo",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F3%2Ftg-regione-meteo%2F1.png&w=3840&q=75",
-                "channel": "rai-3"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "Blob",
-                "description": "Venti minuti di \"surrogato televisivo\". La tv smontata, rimontata e messa a nudo attraverso il monta...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F3%2Fblob%2F1.jpg&w=3840&q=75",
-                "channel": "rai-3"
-            },
             {
                 "start": "2026-12-16T19:15:00.000000Z",
                 "end": "2026-12-16T19:35:00.000000Z",
@@ -484,42 +358,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:08:00.000000Z",
-                "end": "2026-12-16T17:58:00.000000Z",
-                "title": "A Merry Christmas Match(2019)",
-                "description": "Un'aspirante regista teatrale accantona i suoi sogni per onorare la memoria del padre, ma finirà col...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F5Dv6aQcqU5FlYVE3lx4kD14pNdg.jpg&w=3840&q=75",
-                "channel": "rete-4"
-            },
-            {
-                "start": "2026-12-16T17:58:00.000000Z",
-                "end": "2026-12-16T18:32:00.000000Z",
-                "title": "Tg4",
-                "description": "Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4. A segu...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F40%2Ftg4%2F11.jpg&w=3840&q=75",
-                "channel": "rete-4"
-            },
-            {
-                "start": "2026-12-16T18:32:00.000000Z",
-                "end": "2026-12-16T18:48:00.000000Z",
-                "title": "10 minuti",
-                "description": "10 minuti focalizzati sui fatti principali della giornata, con interviste e dibattiti sui temi piu' ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F40%2F10-minuti%2F5.jpg&w=3840&q=75",
-                "channel": "rete-4"
-            },
-            {
-                "start": "2026-12-16T18:48:00.000000Z",
-                "end": "2026-12-16T19:29:00.000000Z",
-                "title": "La promessa(2023)",
-                "description": "Cordoba, 1913. Mentre la Spagna è devastata da alcuni conflitti, c'è un luogo in cui, almeno in appa...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F64808f42e03d43e6abc2de4a_b_3_rs_600.jpg&w=3840&q=75",
-                "channel": "rete-4"
-            },
-            {
                 "start": "2026-12-16T19:29:00.000000Z",
                 "end": "2026-12-16T20:33:00.000000Z",
                 "title": "4 di sera",
@@ -583,48 +421,12 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:55:00.000000Z",
-                "end": "2026-12-16T17:43:00.000000Z",
-                "title": "Dentro la notizia",
-                "description": "Approfondimenti di cronaca, attualita' e molto altro con Gianluigi Nuzzi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F41%2Fdentro-la-notizia%2F6.jpg&w=3840&q=75",
-                "channel": "canale-5"
-            },
-            {
-                "start": "2026-12-16T17:43:00.000000Z",
-                "end": "2026-12-16T18:54:00.000000Z",
-                "title": "Ok il prezzo e' giusto!",
-                "description": "Ogni cosa ha un prezzo, ma solo uno e' quello giusto! Tra intuito, strategia e colpi di scena, i con...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F41%2Fok-il-prezzo-e-giusto%2F2.jpg&w=3840&q=75",
-                "channel": "canale-5"
-            },
-            {
-                "start": "2026-12-16T18:54:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Tg5 Prima Pagina",
-                "description": "Sintesi delle notizie principali del giorno.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F41%2Ftg5-prima-pagina%2F2.jpg&w=3840&q=75",
-                "channel": "canale-5"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:38:00.000000Z",
-                "title": "Tg5",
-                "description": "Le notizie piu' importanti, nazionali e internazionali, con approfondimenti e rubriche, a cura della...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F41%2Ftg5%2F2.jpg&w=3840&q=75",
-                "channel": "canale-5"
-            },
-            {
                 "start": "2026-12-16T19:38:00.000000Z",
                 "end": "2026-12-16T20:20:00.000000Z",
                 "title": "La ruota della fortuna",
                 "description": "Gerry Scotti, Samira e la ruota piu' famosa della tv! I concorrenti devono scoprire le frasi nascost...",
                 "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F41%2Fla-ruota-della-fortuna%2F9.jpg&w=3840&q=75",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fstatic2.mediasetplay.mediaset.it%2FMediaset_Italia_Production_-_Main%2FF314328601034001%2Fmedia%2F7%2F7%2F0ed7d42f-ef5b-4c0c-9680-bc6efe3e0b88%2F3fe333f4-334e-400c-8c09-3f3c9c72bdd5.jpg&w=3840&q=75",
                 "channel": "canale-5"
             },
             {
@@ -660,7 +462,7 @@
                 "title": "Uomini e donne",
                 "description": "L'appuntamento quotidiano con il talk show dei sentimenti. Tra le novita' la presenza di Alessandra ...",
                 "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F41%2Fuomini-e-donne%2F9.jpg&w=3840&q=75",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fstatic2.mediasetplay.mediaset.it%2FMediaset_Italia_Production_-_Main%2FF314749501006101%2Fmedia%2F17%2F81%2F6b6a3882-087a-45c8-a6ce-0f47a5e8f172%2F7a084b15-b759-4aff-9d62-08aebcccf21f.jpg&w=3840&q=75",
                 "channel": "canale-5"
             },
             {
@@ -699,69 +501,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/321/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:03:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "NCIS: Los Angeles(2016)",
-                "description": "La serie segue le avventure della sede di Los Angeles dell'Ufficio Progetti Speciali (Office of Spec...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FdAepkmD4vdfhS82r2OIqF1nwGR5.jpg&w=3840&q=75",
-                "channel": "italia-1"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T16:55:00.000000Z",
-                "title": "Sport mediaset - anticipazione",
-                "description": "Approfondimento quotidiano in diretta sul mondo del calcio e dello sport a cura della redazione gior...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F42%2Fsport-mediaset-anticipazione%2F6.jpg&w=3840&q=75",
-                "channel": "italia-1"
-            },
-            {
-                "start": "2026-12-16T16:55:00.000000Z",
-                "end": "2026-12-16T17:20:00.000000Z",
-                "title": "Sport mediaset",
-                "description": "Approfondimento quotidiano in diretta sul mondo del calcio e dello sport a cura della redazione gior...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F42%2Fsport-mediaset%2F0.jpg&w=3840&q=75",
-                "channel": "italia-1"
-            },
-            {
-                "start": "2026-12-16T17:20:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Studio Aperto Live",
-                "description": "Notizie e approfondimenti in diretta sui temi di attualita' quotidiani a cura della redazione giorna...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F42%2Fstudio-aperto-live%2F7.jpg&w=3840&q=75",
-                "channel": "italia-1"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:56:00.000000Z",
-                "title": "Studio Aperto",
-                "description": "Notizie e approfondimenti in diretta sui temi di attualita' quotidiani a cura della redazione giorna...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F42%2Fstudio-aperto%2F12.jpg&w=3840&q=75",
-                "channel": "italia-1"
-            },
-            {
-                "start": "2026-12-16T17:56:00.000000Z",
-                "end": "2026-12-16T18:32:00.000000Z",
-                "title": "Studio Aperto Mag",
-                "description": "Notizie e approfondimenti in diretta sui temi di attualita' quotidiani a cura della redazione giorna...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F42%2Fstudio-aperto-mag%2F6.png&w=3840&q=75",
-                "channel": "italia-1"
-            },
-            {
-                "start": "2026-12-16T18:32:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "C.s.i. - scena del crimine(2011)",
-                "description": "CSI: Scena del crimine (CSI: Crime Scene Investigation) è un telefilm prodotto dal network statunite...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvlLBcQWpO9X21jDHhgPJnE2aVq.jpg&w=3840&q=75",
-                "channel": "italia-1"
-            },
             {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T19:46:00.000000Z",
@@ -889,33 +628,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:25:00.000000Z",
-                "end": "2026-12-16T17:25:00.000000Z",
-                "title": "La furia e il frastuono",
-                "description": "Dall'invasione giapponese della Manciuria all'assedio di Stalingrado, dall'attacco a Pearl Harbor al...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FtF3M84SAyvthCPNRufCUqORm2NH.jpg&w=3840&q=75",
-                "channel": "la7"
-            },
-            {
-                "start": "2026-12-16T17:25:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "IGNOTO X - Dentro e oltre le storie di cronaca",
-                "description": "Il programma di cronaca condotto da Pino Rinaldi e curato dalla Redazione del TGLa7 diretta da Enric...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimages.la7play.it%2Fmedia%2Fc%2Fhc51df0fc%2Fguidatv%2FLA7%2Fignoto-x-dentro-e-oltre-le-storie-di-cronaca-st-2-programma-d20659b9.jpg%2Fignoto-x-dentro-e-oltre-le-storie-di-cronaca-st-2%2F640x360.webp&w=3840&q=75",
-                "channel": "la7"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:40:00.000000Z",
-                "title": "TG La7 Edizione Delle 20.00",
-                "description": "TG La7 Edizione Delle 20.00 - Direttore Enrico Mentana.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimages.la7play.it%2Fmedia%2Fc%2Fh6e2248ad%2Fguidatv%2FLA7%2Ftg-la7-edizione-delle-20-00-programma-f140a1ce.jpg%2Ftg-la7-edizione-delle-20-00%2F640x360.webp&w=3840&q=75",
-                "channel": "la7"
-            },
-            {
                 "start": "2026-12-16T19:40:00.000000Z",
                 "end": "2026-12-16T19:55:00.000000Z",
                 "title": "OTTO E MEZZO",
@@ -1006,33 +718,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:30:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "L'eroe del mio Natale(2023)",
-                "description": "La dottoressa Nicole Ramsey è dedita al servizio dei militari e delle loro famiglie presso la base c...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FzjQ9cgZTiDN5rxP0zd5Kc30nZxF.jpg&w=3840&q=75",
-                "channel": "Tv8"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T18:25:00.000000Z",
-                "title": "Foodish",
-                "description": "Solo un piatto potrà essere incoronato Foodish: il più memorabile, quello capace di restare ben impr...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F45%2Ffoodish%2F6.jpg&w=3840&q=75",
-                "channel": "Tv8"
-            },
-            {
-                "start": "2026-12-16T18:25:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "Foodish",
-                "description": "Joe Bastianich ed Enzo Iacchetti alla ricerca della cassoela più Foodish di Milano",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F45%2Ffoodish%2F6.jpg&w=3840&q=75",
-                "channel": "Tv8"
-            },
-            {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T19:40:00.000000Z",
                 "title": "Italia Per Due - Anteprima",
@@ -1079,7 +764,7 @@
             },
             {
                 "start": "2026-12-17T02:00:00.000000Z",
-                "end": "2026-12-17T02:55:00.000000Z",
+                "end": "2026-12-17T03:00:00.000000Z",
                 "title": "Il delitto di Ponticelli - L'ombra...",
                 "description": "Ep3 di 4 Fino a prova contraria - Ottobre 1983. Nonostante le numerose incongruenze nell'indagine, i...",
                 "category": "Categoria non disponibile",
@@ -1087,8 +772,8 @@
                 "channel": "Tv8"
             },
             {
-                "start": "2026-12-17T02:55:00.000000Z",
-                "end": "2026-12-17T03:40:00.000000Z",
+                "start": "2026-12-17T03:00:00.000000Z",
+                "end": "2026-12-17T03:50:00.000000Z",
                 "title": "Coppie che uccidono",
                 "description": "Coppie che uccidono",
                 "category": "Categoria non disponibile",
@@ -1096,7 +781,7 @@
                 "channel": "Tv8"
             },
             {
-                "start": "2026-12-17T03:40:00.000000Z",
+                "start": "2026-12-17T03:50:00.000000Z",
                 "end": "2026-12-17T04:30:00.000000Z",
                 "title": "Coppie che uccidono",
                 "description": "Coppie che uccidono",
@@ -1122,24 +807,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/321/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:40:00.000000Z",
-                "end": "2026-12-16T18:20:00.000000Z",
-                "title": "Little Big Italy",
-                "description": "8' Stagione Ep.13 - Glasgow - Francesco Panella scopre i migliori ristoranti italiani all'estero.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F17%2Flittle-big-italy%2F7.jpg&w=3840&q=75",
-                "channel": "nove"
-            },
-            {
-                "start": "2026-12-16T18:20:00.000000Z",
-                "end": "2026-12-16T19:35:00.000000Z",
-                "title": "Cash or Trash - Chi offre di più?",
-                "description": "8' Stagione Ep.3 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F17%2Fcash-or-trash-chi-offre-di-piu%2F6.jpg&w=3840&q=75",
-                "channel": "nove"
-            },
             {
                 "start": "2026-12-16T19:35:00.000000Z",
                 "end": "2026-12-16T20:15:00.000000Z",
@@ -1221,51 +888,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/321/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:57:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "The Cleaning Lady(2024)",
-                "description": "Crime drama sulla doppia vita di Thony De La Rosa, una dottoressa che si reca a Las Vegas per curare...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FeVGaiNUPhwKyiuWH6LfNa60JFyQ.jpg&w=3840&q=75",
-                "channel": "20-mediaset"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T17:36:00.000000Z",
-                "title": "Dr. House - Medical division(2006)",
-                "description": "Gregory House è un medico burbero, di un'onestà quasi brutale, scorbutico nei confronti dei pazienti...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fr0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg&w=3840&q=75",
-                "channel": "20-mediaset"
-            },
-            {
-                "start": "2026-12-16T17:36:00.000000Z",
-                "end": "2026-12-16T18:28:00.000000Z",
-                "title": "Dr. House - Medical division(2006)",
-                "description": "Gregory House è un medico burbero, di un'onestà quasi brutale, scorbutico nei confronti dei pazienti...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fr0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg&w=3840&q=75",
-                "channel": "20-mediaset"
-            },
-            {
-                "start": "2026-12-16T18:28:00.000000Z",
-                "end": "2026-12-16T19:14:00.000000Z",
-                "title": "Chicago Fire(2024)",
-                "description": "Nessun lavoro è più stressante e pericoloso, ma al tempo stesso stimolante e coinvolgente di quello ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FotaBZzLIqrKdXcovbAvVONJCnb4.jpg&w=3840&q=75",
-                "channel": "20-mediaset"
-            },
-            {
-                "start": "2026-12-16T19:14:00.000000Z",
-                "end": "2026-12-16T19:38:00.000000Z",
-                "title": "THE BIG BANG THEORY(2009)",
-                "description": "Pasadena, California. Quattro giovani scienziati di diversi campi – il fisico sperimentale Leonard H...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FrwYvhVv0vwbulMwxOfEsuAr1JrT.jpg&w=3840&q=75",
-                "channel": "20-mediaset"
-            },
             {
                 "start": "2026-12-16T19:38:00.000000Z",
                 "end": "2026-12-16T20:06:00.000000Z",
@@ -1366,42 +988,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:03:00.000000Z",
-                "end": "2026-12-16T16:51:00.000000Z",
-                "title": "Squadra Speciale Cobra 11(1996)",
-                "description": "Squadra Speciale Cobra 11 è una serie televisiva tedesca creata da Claude Cueni, prodotta dal 1995 e...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d8c1ce1e246c511cb990_b_44_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-4"
-            },
-            {
-                "start": "2026-12-16T16:51:00.000000Z",
-                "end": "2026-12-16T17:56:00.000000Z",
-                "title": "Delitti in Paradiso(2020)",
-                "description": "La serie si svolge nella splendida cornice di una piccola isola caraibica, Saint-Marie, dove il poli...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FnCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg&w=3840&q=75",
-                "channel": "rai-4"
-            },
-            {
-                "start": "2026-12-16T17:56:00.000000Z",
-                "end": "2026-12-16T18:50:00.000000Z",
-                "title": "Delitti in Paradiso(2020)",
-                "description": "La serie si svolge nella splendida cornice di una piccola isola caraibica, Saint-Marie, dove il poli...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FnCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg&w=3840&q=75",
-                "channel": "rai-4"
-            },
-            {
-                "start": "2026-12-16T18:50:00.000000Z",
-                "end": "2026-12-16T19:36:00.000000Z",
-                "title": "Hawaii Five-0(2017)",
-                "description": "Crime poliziesco, remake della famosa serie anni '70 che segue le vicende di un gruppo d'élite della...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FtLccUh3uazZ9TkLhe53UwprJhI4.jpg&w=3840&q=75",
-                "channel": "rai-4"
-            },
-            {
                 "start": "2026-12-16T19:36:00.000000Z",
                 "end": "2026-12-16T20:19:00.000000Z",
                 "title": "Hawaii Five-0(2017)",
@@ -1448,7 +1034,7 @@
             },
             {
                 "start": "2026-12-17T02:12:00.000000Z",
-                "end": "2026-12-17T02:57:00.000000Z",
+                "end": "2026-12-17T02:56:00.000000Z",
                 "title": "Pagan Peak(2019)",
                 "description": "Su un passo di montagna, sul confine tedesco-austriaco, viene ritrovato un cadavere. Le autorità inv...",
                 "category": "Categoria non disponibile",
@@ -1456,7 +1042,7 @@
                 "channel": "rai-4"
             },
             {
-                "start": "2026-12-17T02:57:00.000000Z",
+                "start": "2026-12-17T02:56:00.000000Z",
                 "end": "2026-12-17T04:33:00.000000Z",
                 "title": "Fire Country(2024)",
                 "description": "In cerca di redenzione e di riduzione della pena detentiva, il giovane detenuto Bode Donovan si unis...",
@@ -1482,42 +1068,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:15:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "Heartland",
-                "description": "Situato nel panorama mozzafiato delle Montagne Rocciose dell'Alberta, Heartland è un dramma familiar...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F11nGiX6hLdexBD4TVUAAVzSIAQy.jpg&w=3840&q=75",
-                "channel": "rai-premium"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T17:55:00.000000Z",
-                "title": "Che Dio ci aiuti(2011)",
-                "description": "Che Dio ci aiuti è una serie TV italiana.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d884ce1e246c511cb87a_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-premium"
-            },
-            {
-                "start": "2026-12-16T17:55:00.000000Z",
-                "end": "2026-12-16T18:45:00.000000Z",
-                "title": "Che Dio ci aiuti(2011)",
-                "description": "Che Dio ci aiuti è una serie TV italiana.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d884ce1e246c511cb87a_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-premium"
-            },
-            {
-                "start": "2026-12-16T18:45:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "Il paradiso delle signore(2026)",
-                "description": "Le storie, gli amori, le speranze e le delusioni che ruotano attorno al primo grande magazzino per s...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F7v3bO3pNnyLHLlwETtmyQxKV2Ba.jpg&w=3840&q=75",
-                "channel": "rai-premium"
-            },
             {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T20:20:00.000000Z",
@@ -1608,42 +1158,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:12:00.000000Z",
-                "end": "2026-12-16T17:06:00.000000Z",
-                "title": "La casa nella prateria(1982)",
-                "description": "La serie narra le difficoltose vicissitudini di una tradizionale famiglia americana che vive in una ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FjqQznjVIvpQkaKJnlwLEY3hO1to.jpg&w=3840&q=75",
-                "channel": "mediaset-27"
-            },
-            {
-                "start": "2026-12-16T17:06:00.000000Z",
-                "end": "2026-12-16T18:06:00.000000Z",
-                "title": "La casa nella prateria(1982)",
-                "description": "La serie narra le difficoltose vicissitudini di una tradizionale famiglia americana che vive in una ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FjqQznjVIvpQkaKJnlwLEY3hO1to.jpg&w=3840&q=75",
-                "channel": "mediaset-27"
-            },
-            {
-                "start": "2026-12-16T18:06:00.000000Z",
-                "end": "2026-12-16T19:02:00.000000Z",
-                "title": "Magnum P.I.(1982)",
-                "description": "Un investigatore privato che lavora quando vuole, vive in una tenuta sul mare alle Hawaii, guida una...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FnOIMQQi5nwoIJzBegRBlmDkSZS1.jpg&w=3840&q=75",
-                "channel": "mediaset-27"
-            },
-            {
-                "start": "2026-12-16T19:02:00.000000Z",
-                "end": "2026-12-16T20:06:00.000000Z",
-                "title": "Magnum P.I.(1982)",
-                "description": "Un investigatore privato che lavora quando vuole, vive in una tenuta sul mare alle Hawaii, guida una...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FnOIMQQi5nwoIJzBegRBlmDkSZS1.jpg&w=3840&q=75",
-                "channel": "mediaset-27"
-            },
             {
                 "start": "2026-12-16T20:06:00.000000Z",
                 "end": "2026-12-16T22:01:00.000000Z",
@@ -1753,44 +1267,8 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:32:00.000000Z",
-                "end": "2026-12-16T17:28:00.000000Z",
-                "title": "Love, Reason, Get Even(2021)",
-                "description": "Esra, una cameriera, pensa di poter dare una svolta alla sua vita attraverso un matrimonio di conven...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FkWLUwqkkq3nrmNSBZqdmylZl731.jpg&w=3840&q=75",
-                "channel": "la-5"
-            },
-            {
-                "start": "2026-12-16T17:28:00.000000Z",
-                "end": "2026-12-16T18:25:00.000000Z",
-                "title": "Love, Reason, Get Even(2021)",
-                "description": "Esra, una cameriera, pensa di poter dare una svolta alla sua vita attraverso un matrimonio di conven...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FkWLUwqkkq3nrmNSBZqdmylZl731.jpg&w=3840&q=75",
-                "channel": "la-5"
-            },
-            {
-                "start": "2026-12-16T18:25:00.000000Z",
-                "end": "2026-12-16T18:56:00.000000Z",
-                "title": "Amici di Maria",
-                "description": "Lezioni, sfide ed emozioni. Accanto a canto e ballo arrivano nuove discipline sportive e una commiss...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F29%2Famici-di-maria%2F6.jpg&w=3840&q=75",
-                "channel": "la-5"
-            },
-            {
-                "start": "2026-12-16T18:56:00.000000Z",
-                "end": "2026-12-16T20:15:00.000000Z",
-                "title": "Uomini e donne",
-                "description": "L'appuntamento quotidiano con il talk show dei sentimenti. Tra le novita' la presenza di Alessandra ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F29%2Fuomini-e-donne%2F10.jpg&w=3840&q=75",
-                "channel": "la-5"
-            },
-            {
-                "start": "2026-12-16T20:15:00.000000Z",
-                "end": "2026-12-16T22:30:00.000000Z",
+                "start": "2026-12-16T20:18:00.000000Z",
+                "end": "2026-12-16T22:33:00.000000Z",
                 "title": "Downton Abbey II: Una nuova era(2022)",
                 "description": "Un nuovo capitolo nelle vite degli abitanti di Downton Abbey: la Contessa Madre di Grantham svela a ...",
                 "category": "Categoria non disponibile",
@@ -1798,8 +1276,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-16T22:30:00.000000Z",
-                "end": "2026-12-16T23:56:00.000000Z",
+                "start": "2026-12-16T22:33:00.000000Z",
+                "end": "2026-12-16T23:59:00.000000Z",
                 "title": "The Royal Saga",
                 "description": "Lavinia Orefici accompagna il pubblico in un affascinante viaggio tra lusso e potere, dal mondo dei ...",
                 "category": "Categoria non disponibile",
@@ -1807,8 +1285,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-16T23:56:00.000000Z",
-                "end": "2026-12-17T01:13:00.000000Z",
+                "start": "2026-12-16T23:59:00.000000Z",
+                "end": "2026-12-17T01:16:00.000000Z",
                 "title": "The Royal Saga",
                 "description": "Harry e Meghan, andata e ritorno: dalla fuga a Hollywood al rientro a Londra, la nuova vita lontano ...",
                 "category": "Categoria non disponibile",
@@ -1816,8 +1294,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T01:13:00.000000Z",
-                "end": "2026-12-17T01:56:00.000000Z",
+                "start": "2026-12-17T01:16:00.000000Z",
+                "end": "2026-12-17T01:59:00.000000Z",
                 "title": "Love, Reason, Get Even(2021)",
                 "description": "Esra, una cameriera, pensa di poter dare una svolta alla sua vita attraverso un matrimonio di conven...",
                 "category": "Categoria non disponibile",
@@ -1825,8 +1303,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T01:56:00.000000Z",
-                "end": "2026-12-17T02:39:00.000000Z",
+                "start": "2026-12-17T01:59:00.000000Z",
+                "end": "2026-12-17T02:42:00.000000Z",
                 "title": "Love, Reason, Get Even(2021)",
                 "description": "Esra, una cameriera, pensa di poter dare una svolta alla sua vita attraverso un matrimonio di conven...",
                 "category": "Categoria non disponibile",
@@ -1834,8 +1312,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T02:39:00.000000Z",
-                "end": "2026-12-17T03:23:00.000000Z",
+                "start": "2026-12-17T02:42:00.000000Z",
+                "end": "2026-12-17T03:26:00.000000Z",
                 "title": "Love, Reason, Get Even(2021)",
                 "description": "Esra, una cameriera, pensa di poter dare una svolta alla sua vita attraverso un matrimonio di conven...",
                 "category": "Categoria non disponibile",
@@ -1843,8 +1321,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T03:23:00.000000Z",
-                "end": "2026-12-17T03:48:00.000000Z",
+                "start": "2026-12-17T03:26:00.000000Z",
+                "end": "2026-12-17T03:51:00.000000Z",
                 "title": "Vivere(1999)",
                 "description": "A Como si intrecciano le vicende di alcune famiglie: i Gherardi con Alfio, imprenditore sposato con ...",
                 "category": "Categoria non disponibile",
@@ -1852,8 +1330,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T03:48:00.000000Z",
-                "end": "2026-12-17T04:11:00.000000Z",
+                "start": "2026-12-17T03:51:00.000000Z",
+                "end": "2026-12-17T04:14:00.000000Z",
                 "title": "Vivere(1999)",
                 "description": "A Como si intrecciano le vicende di alcune famiglie: i Gherardi con Alfio, imprenditore sposato con ...",
                 "category": "Categoria non disponibile",
@@ -1861,8 +1339,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T04:11:00.000000Z",
-                "end": "2026-12-17T04:35:00.000000Z",
+                "start": "2026-12-17T04:14:00.000000Z",
+                "end": "2026-12-17T04:38:00.000000Z",
                 "title": "Vivere(1999)",
                 "description": "A Como si intrecciano le vicende di alcune famiglie: i Gherardi con Alfio, imprenditore sposato con ...",
                 "category": "Categoria non disponibile",
@@ -1870,8 +1348,8 @@
                 "channel": "la-5"
             },
             {
-                "start": "2026-12-17T04:35:00.000000Z",
-                "end": "2026-12-17T05:35:00.000000Z",
+                "start": "2026-12-17T04:38:00.000000Z",
+                "end": "2026-12-17T05:38:00.000000Z",
                 "title": "Vivere(1999)",
                 "description": "A Como si intrecciano le vicende di alcune famiglie: i Gherardi con Alfio, imprenditore sposato con ...",
                 "category": "Categoria non disponibile",
@@ -1887,42 +1365,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:50:00.000000Z",
-                "end": "2026-12-16T16:25:00.000000Z",
-                "title": "Abito da sposa cercasi",
-                "description": "13' Stagione Ep.7 - Caro papà - Emily e suo padre, sempre ricco di opinioni, vogliono un abito nuzia...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F37%2Fabito-da-sposa-cercasi%2F5.jpg&w=3840&q=75",
-                "channel": "real-time"
-            },
-            {
-                "start": "2026-12-16T16:25:00.000000Z",
-                "end": "2026-12-16T17:25:00.000000Z",
-                "title": "L'atelier delle cerimonie",
-                "description": "1' Stagione Ep.6 - Mia, Dora, Ginny - Tra richieste fiabesche e abiti da comunione, Mariarosaria aff...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F37%2Flatelier-delle-cerimonie%2F5.jpg&w=3840&q=75",
-                "channel": "real-time"
-            },
-            {
-                "start": "2026-12-16T17:25:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "Cortesie per gli ospiti",
-                "description": "23' Stagione Ep.3 - Chiara e Riccardo vs Desiree e Alessandro - Oggi la sfida è tra due coppie compe...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F37%2Fcortesie-per-gli-ospiti%2F5.jpg&w=3840&q=75",
-                "channel": "real-time"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T19:35:00.000000Z",
-                "title": "Casa a prima vista",
-                "description": "9' Stagione Ep.75 - Speciale Mi vs. Rm - I team di Milano e Roma tornano a sfidarsi: chi troverà la ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F37%2Fcasa-a-prima-vista%2F6.jpg&w=3840&q=75",
-                "channel": "real-time"
-            },
             {
                 "start": "2026-12-16T19:35:00.000000Z",
                 "end": "2026-12-16T20:40:00.000000Z",
@@ -2014,15 +1456,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T17:05:00.000000Z",
-                "end": "2026-12-16T20:15:00.000000Z",
-                "title": "C’era una volta… a Hollywood",
-                "description": "Once Upon a Time... in Hollywood di Quentin Tarantino visita Los Angeles del 1969, dove tutto sta ca...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F2Y2fa6toXK1NJrhE9jBCOaJvred.jpg&w=3840&q=75",
-                "channel": "la7-cinema"
-            },
-            {
                 "start": "2026-12-16T20:15:00.000000Z",
                 "end": "2026-12-16T22:00:00.000000Z",
                 "title": "BABBO b******o(2016)",
@@ -2076,15 +1509,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T17:50:00.000000Z",
-                "end": "2026-12-16T20:16:00.000000Z",
-                "title": "I Cesaroni(2006)",
-                "description": "I Cesaroni è una serie televisiva italiana prodotta dalla Publispei per RTI e andata in onda dal 7 s...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d877ce1e246c511cb842_b_3_rs_600.jpg&w=3840&q=75",
-                "channel": "mediaset-extra"
-            },
             {
                 "start": "2026-12-16T20:16:00.000000Z",
                 "end": "2026-12-16T23:27:00.000000Z",
@@ -2166,42 +1590,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:46:00.000000Z",
-                "end": "2026-12-16T16:36:00.000000Z",
-                "title": "Monk(2009)",
-                "description": "Adrian Monk è un detective del dipartimento di polizia di San Francisco. In seguito all'omicidio di ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FdMY7XUfEAK0Rl8hsgc8ufEOaiZ2.jpg&w=3840&q=75",
-                "channel": "topcrime"
-            },
-            {
-                "start": "2026-12-16T16:36:00.000000Z",
-                "end": "2026-12-16T17:31:00.000000Z",
-                "title": "Cold Case - Delitti irrisolti(2003)",
-                "description": "L'unica detective donna della squadra omicidi di Philadelphia trova la sua vocazione quando le vengo...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d82ece1e246c511cb6ef_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "topcrime"
-            },
-            {
-                "start": "2026-12-16T17:31:00.000000Z",
-                "end": "2026-12-16T18:22:00.000000Z",
-                "title": "Cold Case - Delitti irrisolti(2003)",
-                "description": "L'unica detective donna della squadra omicidi di Philadelphia trova la sua vocazione quando le vengo...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d82ece1e246c511cb6ef_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "topcrime"
-            },
-            {
-                "start": "2026-12-16T18:22:00.000000Z",
-                "end": "2026-12-16T19:19:00.000000Z",
-                "title": "Rizzoli & Isles(2015)",
-                "description": "Per risolvere i casi Jane Rizzoli, detective di Boston, si avvale della collaborazione di Maura Isle...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FsuL7cJdywRnTmsT1RNjE78iJTsG.jpg&w=3840&q=75",
-                "channel": "topcrime"
-            },
             {
                 "start": "2026-12-16T19:19:00.000000Z",
                 "end": "2026-12-16T20:14:00.000000Z",
@@ -2329,42 +1717,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:55:00.000000Z",
-                "end": "2026-12-16T16:55:00.000000Z",
-                "title": "Avventure impossibili(2015)",
-                "description": "Josh Gates gira il mondo per indagare sui misteri irrisolti più famosi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F9UIVlzVipr5tl7LKHmAi6ipJErM.jpg&w=3840&q=75",
-                "channel": "discovery"
-            },
-            {
-                "start": "2026-12-16T16:55:00.000000Z",
-                "end": "2026-12-16T17:55:00.000000Z",
-                "title": "Avventure impossibili(2015)",
-                "description": "Josh Gates gira il mondo per indagare sui misteri irrisolti più famosi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F9UIVlzVipr5tl7LKHmAi6ipJErM.jpg&w=3840&q=75",
-                "channel": "discovery"
-            },
-            {
-                "start": "2026-12-16T17:55:00.000000Z",
-                "end": "2026-12-16T19:05:00.000000Z",
-                "title": "Marchio di fabbrica(2006)",
-                "description": "Scopriamo come vengono costruiti oggetti di uso quotidiano come il the, i furgoni Iveco, i bastoncin...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FgFBHzqK4zRT0lFZkvPtLYSGJOWU.jpg&w=3840&q=75",
-                "channel": "discovery"
-            },
-            {
-                "start": "2026-12-16T19:05:00.000000Z",
-                "end": "2026-12-16T20:15:00.000000Z",
-                "title": "Marchio di fabbrica(2006)",
-                "description": "Scopriamo come vengono costruiti oggetti di uso quotidiano come il the, i furgoni Iveco, i bastoncin...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FgFBHzqK4zRT0lFZkvPtLYSGJOWU.jpg&w=3840&q=75",
-                "channel": "discovery"
-            },
-            {
                 "start": "2026-12-16T20:15:00.000000Z",
                 "end": "2026-12-16T21:10:00.000000Z",
                 "title": "Avventure impossibili con Josh Gates(2015)",
@@ -2464,33 +1816,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T16:40:00.000000Z",
-                "title": "Rimozione forzata",
-                "description": "2' Stagione Ep.2 - Scarti - Robbie abbassa la guardia durante il sequestro di una Porsche, ma con co...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F44%2Frimozione-forzata%2F1.jpg&w=3840&q=75",
-                "channel": "dmax"
-            },
-            {
-                "start": "2026-12-16T16:40:00.000000Z",
-                "end": "2026-12-16T18:40:00.000000Z",
-                "title": "Vado a vivere nel bosco",
-                "description": "7' Stagione Ep.6 - Giovane coppia - I Raney aiutano una giovane coppia a salvare la casa coperta di ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F44%2Fvado-a-vivere-nel-bosco%2F8.jpg&w=3840&q=75",
-                "channel": "dmax"
-            },
-            {
-                "start": "2026-12-16T18:40:00.000000Z",
-                "end": "2026-12-16T20:40:00.000000Z",
-                "title": "Border Control Turchia",
-                "description": "1' Stagione Ep.2 - Seguiamo il lavoro degli agenti che lavorano alle dogane turche.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F44%2Fborder-control-turchia%2F5.jpg&w=3840&q=75",
-                "channel": "dmax"
-            },
-            {
                 "start": "2026-12-16T20:40:00.000000Z",
                 "end": "2026-12-16T21:40:00.000000Z",
                 "title": "Quella pazza fattoria",
@@ -2589,69 +1914,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:54:00.000000Z",
-                "end": "2026-12-16T16:24:00.000000Z",
-                "title": "Dragon Ball GT",
-                "description": "Il drago che e' uscito dalla sfera con due stelline si chiama Rian-Scenron e sembra che non abbia gr...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5f91c1cda4683f087f94708c_b_5_rs_600.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
-            {
-                "start": "2026-12-16T16:24:00.000000Z",
-                "end": "2026-12-16T16:53:00.000000Z",
-                "title": "Detective conan",
-                "description": "Goro, Ran e Conan vengono invitati da un loro amico a trascorrere un paio di giorni nella sua citta'...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fz67lpMtm8YGykJO4p89meuNMvj8.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
-            {
-                "start": "2026-12-16T16:53:00.000000Z",
-                "end": "2026-12-16T17:22:00.000000Z",
-                "title": "Detective conan",
-                "description": "Conan e i suoi amici, impegnati in un caso dai risvolti misteriosi e complicati, scoprono nuovi indi...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fz67lpMtm8YGykJO4p89meuNMvj8.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
-            {
-                "start": "2026-12-16T17:22:00.000000Z",
-                "end": "2026-12-16T17:50:00.000000Z",
-                "title": "Detective conan",
-                "description": "Casualmente, davanti al parco, Conan ed i suoi amichetti si imbattono in un ragazzo mascherato dall'...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fz67lpMtm8YGykJO4p89meuNMvj8.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
-            {
-                "start": "2026-12-16T17:50:00.000000Z",
-                "end": "2026-12-16T18:21:00.000000Z",
-                "title": "Naruto Shippuden",
-                "description": "Hagoromo sceglie Ashura come suo successore e questo sorprende tutti al villaggio. Viene organizzata...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d8f8ce1e246c511cba8d_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
-            {
-                "start": "2026-12-16T18:21:00.000000Z",
-                "end": "2026-12-16T18:51:00.000000Z",
-                "title": "Naruto Shippuden",
-                "description": "La Squadra 7 termina una missione e viene congedata per tutta la giornata. Desiderando una missione ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d8f8ce1e246c511cba8d_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
-            {
-                "start": "2026-12-16T18:51:00.000000Z",
-                "end": "2026-12-16T19:21:00.000000Z",
-                "title": "Naruto Shippuden",
-                "description": "Dato che la Madre puo' assorbire ogni tecnica, Naruto decide di cambiare tattica e di metterla alle ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d8f8ce1e246c511cba8d_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "mediaset-italia-due"
-            },
             {
                 "start": "2026-12-16T19:21:00.000000Z",
                 "end": "2026-12-16T19:48:00.000000Z",
@@ -2815,24 +2077,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T18:10:00.000000Z",
-                "title": "Vera(2011)",
-                "description": "L'Ispettore capo Vera Stanhope (Brenda Blethyn) è una detective alla soglia della pensione della fit...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d876ce1e246c511cb83e_b_9_rs_600.jpg&w=3840&q=75",
-                "channel": "giallo"
-            },
-            {
-                "start": "2026-12-16T18:10:00.000000Z",
-                "end": "2026-12-16T20:10:00.000000Z",
-                "title": "L'ispettore Barnaby(1997)",
-                "description": "L'ispettore capo Tom Barnaby della polizia di Midsomer e il suo fidato sergente, Gavin Troy, , devon...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d865ce1e246c511cb7ec_b_23_rs_600.jpg&w=3840&q=75",
-                "channel": "giallo"
-            },
-            {
                 "start": "2026-12-16T20:10:00.000000Z",
                 "end": "2026-12-16T22:10:00.000000Z",
                 "title": "Vera(2011)",
@@ -2905,42 +2149,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T17:05:00.000000Z",
-                "title": "Cucine da incubo",
-                "description": "Ep1 di 10 Borgo Antico - La versione tutta italiana di Cucine da Incubo. In questa puntata, lo Chef ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2Fb66a373a-d4ee-45d9-88ab-f82252a3fc67%2Fbackground%2F600&w=3840&q=75",
-                "channel": "cielo"
-            },
-            {
-                "start": "2026-12-16T17:05:00.000000Z",
-                "end": "2026-12-16T17:10:00.000000Z",
-                "title": "Celebrity Chef - Anteprima",
-                "description": "Alessandro Borghese apre le porte dei suoi ristoranti, milanese e veneziano, a due celebrities che c...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F32e75e53-e8b9-4985-a5c1-beac1d12b813%2Fbackground%2F600&w=3840&q=75",
-                "channel": "cielo"
-            },
-            {
-                "start": "2026-12-16T17:10:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "Alessandro Borghese - Celebrity Chef",
-                "description": "Ep37 di 60 - Alessandro Borghese oggi apre le porte del suo ristorante di Venezia a Dario Vergassola...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F4096771a-9ab6-4600-a6e4-28a4b0958ec7%2Fbackground%2F600&w=3840&q=75",
-                "channel": "cielo"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "Cucine da incubo",
-                "description": "Ep3 di 6 Onassis Village - Viterbo - Antonino Cannavacciuolo e' all'Onassis Village, gestito da Dori...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F1ac7606e-9452-49ca-8fe2-65f8afd52c52%2Fbackground%2F600&w=3840&q=75",
-                "channel": "cielo"
-            },
-            {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T20:00:00.000000Z",
                 "title": "Friends(1994)",
@@ -2978,7 +2186,7 @@
             },
             {
                 "start": "2026-12-17T00:30:00.000000Z",
-                "end": "2026-12-17T02:20:00.000000Z",
+                "end": "2026-12-17T02:15:00.000000Z",
                 "title": "The Keeper(2009)",
                 "description": "Roland Sallinger, un poliziotto di Los Angeles, e il suo partner Trevor irrompono nel covo di una ba...",
                 "category": "Categoria non disponibile",
@@ -2986,7 +2194,7 @@
                 "channel": "cielo"
             },
             {
-                "start": "2026-12-17T02:20:00.000000Z",
+                "start": "2026-12-17T02:15:00.000000Z",
                 "end": "2026-12-17T03:00:00.000000Z",
                 "title": "Affari di famiglia",
                 "description": "Ep5 di 25 Leggende del baseball - Mentre Corey e' alle prese con i videogiochi, Rick valuta attentam...",
@@ -3039,60 +2247,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T16:20:00.000000Z",
-                "title": "La cucina delle monache",
-                "description": "7' Stagione Ep.8 - Baccalà con prugne e pinoli e roccocò: sapori che profumano di festa.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F92%2Fla-cucina-delle-monache%2F7.jpg&w=3840&q=75",
-                "channel": "foodnetwork"
-            },
-            {
-                "start": "2026-12-16T16:20:00.000000Z",
-                "end": "2026-12-16T16:55:00.000000Z",
-                "title": "La cucina delle monache",
-                "description": "7' Stagione Ep.7 - Risi e bisi al sugo scampà e Chicken Joy: tradizione e nuovi ricordi a tavola.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F92%2Fla-cucina-delle-monache%2F7.jpg&w=3840&q=75",
-                "channel": "foodnetwork"
-            },
-            {
-                "start": "2026-12-16T16:55:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "I segreti di Nonna Pina",
-                "description": "1' Stagione Ep.3 - Dalla tradizione: pasta alla tranese e melanzane alla parmigiana.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F92%2Fi-segreti-di-nonna-pina%2F5.jpg&w=3840&q=75",
-                "channel": "foodnetwork"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T18:05:00.000000Z",
-                "title": "I segreti di Nonna Pina",
-                "description": "1' Stagione Ep.8 - Nonna Pina in cucina: spaghetti alla trappitara e carciofi del contadino.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F92%2Fi-segreti-di-nonna-pina%2F5.jpg&w=3840&q=75",
-                "channel": "foodnetwork"
-            },
-            {
-                "start": "2026-12-16T18:05:00.000000Z",
-                "end": "2026-12-16T18:40:00.000000Z",
-                "title": "I segreti di Nonna Pina",
-                "description": "1' Stagione Ep.1 - Nonna Pina in cucina: spaghetti alla trappitara e carciofi del contadino.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F92%2Fi-segreti-di-nonna-pina%2F5.jpg&w=3840&q=75",
-                "channel": "foodnetwork"
-            },
-            {
-                "start": "2026-12-16T18:40:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "I segreti di Nonna Pina",
-                "description": "1' Stagione Ep.6 - Sorprese in cucina: risotto ai mandarini e tacchino con cipolle.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F92%2Fi-segreti-di-nonna-pina%2F5.jpg&w=3840&q=75",
-                "channel": "foodnetwork"
-            },
             {
                 "start": "2026-12-16T19:15:00.000000Z",
                 "end": "2026-12-16T19:50:00.000000Z",
@@ -3256,42 +2410,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "Come nuova con Jennifer",
-                "description": "1' Stagione Ep.4 - Il beige - Jennifer è determinata a sistemare casa di una persona a lei molto car...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F59%2Fcome-nuova-con-jennifer%2F1614264154670.jpg&w=3840&q=75",
-                "channel": "home-and-garden-tv"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Ristrutturazione a sorpresa",
-                "description": "1' Stagione Ep.6 - Oasi - Jon Knight trasforma il giardino di una famiglia in unoasi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F59%2Fristrutturazione-a-sorpresa%2F5.jpg&w=3840&q=75",
-                "channel": "home-and-garden-tv"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Ristrutturazione a sorpresa",
-                "description": "1' Stagione Ep.7 - Giovane famiglia - Jon e la sua squadra sorprendono una famiglia trasformando il ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F59%2Fristrutturazione-a-sorpresa%2F5.jpg&w=3840&q=75",
-                "channel": "home-and-garden-tv"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T20:00:00.000000Z",
-                "title": "Ristrutturazione a sorpresa",
-                "description": "1' Stagione Ep.8 - Il garage - Jon Knight trasforma un garage inutilizzato in una cucina a vista e i...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F59%2Fristrutturazione-a-sorpresa%2F5.jpg&w=3840&q=75",
-                "channel": "home-and-garden-tv"
-            },
-            {
                 "start": "2026-12-16T20:00:00.000000Z",
                 "end": "2026-12-16T21:00:00.000000Z",
                 "title": "Ristrutturazione a sorpresa",
@@ -3390,60 +2508,6 @@
         "logo": "https://api.superguidatv.it/v1/channels/218/logo?width=120&theme=dark",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/rai/rai-premium/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:30:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "CHIESA VIVA",
-                "description": "Chiesa Viva - Il programma che racconta ogni giorno le storie e le riflessioni di una comunita' univ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F52%2Fchiesa-viva%2F5.jpg&w=3840&q=75",
-                "channel": "tv2000"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Rosario In Diretta Da Lourdes.",
-                "description": "Rosario In Diretta Da Lourdes. - Rosario in diretta da Lourdes",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F52%2Frosario-in-da-lourdes%2F5.jpg&w=3840&q=75",
-                "channel": "tv2000"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Tg2000",
-                "description": "Tg2000 - Notiziario",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F52%2Ftg-2000%2F5.png&w=3840&q=75",
-                "channel": "tv2000"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:45:00.000000Z",
-                "title": "Santa Messa",
-                "description": "Santa Messa - Santa Messa celebrata dal Santuario del Divino Amore",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F52%2Fsanta-messa%2F11.jpg&w=3840&q=75",
-                "channel": "tv2000"
-            },
-            {
-                "start": "2026-12-16T18:45:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "AVANZI IL PROSSIMO TUTTI A TAVOLA  - LA RICETTA",
-                "description": "Avanzi il prossimo La Ricetta - Avanzi il prossimo, tutti a tavola - la ricetta",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F52%2Favanzi-il-prossimo-tutti-a-tavola-la-ricetta%2F0.jpg&w=3840&q=75",
-                "channel": "tv2000"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:45:00.000000Z",
-                "title": "SANTO ROSARIO DA CASCIA LUNGO",
-                "description": "Santo Rosario da Cascia - Santo Rosario da Cascia",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F52%2Fsanto-rosario-da-cascia-lungo%2F5.jpg&w=3840&q=75",
-                "channel": "tv2000"
-            },
             {
                 "start": "2026-12-16T19:45:00.000000Z",
                 "end": "2026-12-16T20:10:00.000000Z",
@@ -3570,69 +2634,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T16:40:00.000000Z",
-                "title": "Parola di chef - Stag. 12 Ep. 3 - Davide Camaioni",
-                "description": "S12 Ep3 Davide Camaioni - Una generazione di giovani chef si racconta in una serie tv: la passione, ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F524%2Fparola-di-chef%2F10.jpg&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
-            {
-                "start": "2026-12-16T16:40:00.000000Z",
-                "end": "2026-12-16T17:10:00.000000Z",
-                "title": "Beker on tour Colline del Prosecco - Stag. 45 Ep. 4 - Petto di pollo e braciole",
-                "description": "S45 Ep4 Petto di pollo e braciole - Fabrizio Nonis 'El Beker', il vostro macellaio di fiducia, in un...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F524%2Fbeker-on-tour%2F10.jpg&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
-            {
-                "start": "2026-12-16T17:10:00.000000Z",
-                "end": "2026-12-16T17:40:00.000000Z",
-                "title": "Mangio tutto tranne: Oman",
-                "description": "S4 Ep6 - L'ultima tappa per Giovanni in Oman e' Salalah: si parte dal mercato del pesce, poi assaggi...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F87a5ceb5-e40b-4248-b425-45a1696e31e7%2Fbackground%2F600&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
-            {
-                "start": "2026-12-16T17:40:00.000000Z",
-                "end": "2026-12-16T18:05:00.000000Z",
-                "title": "Casa Perbellini",
-                "description": "Ep8 di 12 Scampi / Basilico - Lo stile inconfondibile dello chef pluristellato Giancarlo Perbellini,...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F524%2Fcasa-perbellini%2F1.jpg&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
-            {
-                "start": "2026-12-16T18:05:00.000000Z",
-                "end": "2026-12-16T18:35:00.000000Z",
-                "title": "Natale da Giorgione",
-                "description": "Giorgione prepara i piatti del suo Natale",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F25f789f0-3e97-4670-b3de-869e46e85225%2Fbackground%2F600&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
-            {
-                "start": "2026-12-16T18:35:00.000000Z",
-                "end": "2026-12-16T19:05:00.000000Z",
-                "title": "Fuoco - Stag. 2 Ep. 6 - Il fagiano",
-                "description": "S2 Ep6 Il fagiano - Un ritorno al fuoco vivo come unica forma di cottura: Max Mariola insegna trucch...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F524%2Ffuoco%2F6.jpg&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
-            {
-                "start": "2026-12-16T19:05:00.000000Z",
-                "end": "2026-12-16T19:35:00.000000Z",
-                "title": "Giorgione: orto e cucina - Lago di...",
-                "description": "Ep1 di 6 Caciofiore - Giorgione e' protagonista di piacevoli avventure nell'orto e in cucina. Il nos...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F524%2Fgiorgione%2F0.jpg&w=3840&q=75",
-                "channel": "gambero-rosso"
-            },
             {
                 "start": "2026-12-16T19:35:00.000000Z",
                 "end": "2026-12-16T20:05:00.000000Z",
@@ -3823,42 +2824,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "World War II con Tom Hanks",
-                "description": "S1 Ep13 di 20 Operazione Overlord - Lo sbarco in Normandia e' una delle piu' complesse operazioni mi...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FxVN8rq2VM9cvFmM0grv1AFnhO6d.jpg&w=3840&q=75",
-                "channel": "history-channel"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T17:40:00.000000Z",
-                "title": "World War II con Tom Hanks",
-                "description": "S1 Ep14 di 20 La guerra in Asia - Tra bombardamenti e offensive, cruenti battaglie devastano ogni an...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FxVN8rq2VM9cvFmM0grv1AFnhO6d.jpg&w=3840&q=75",
-                "channel": "history-channel"
-            },
-            {
-                "start": "2026-12-16T17:40:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "Enigmi Alieni",
-                "description": "S17 Ep16 di 20 Avvistamenti in Gran Bretagna - Da sempre la Gran Bretagna e' un luogo ricco di miste...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FvBk9KQW01pJJfn3wAL2MJgTMch1.jpg&w=3840&q=75",
-                "channel": "history-channel"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "Affari di famiglia",
-                "description": "Rick e Corey scoprono uno skateboard autografato da Carrie Fisher. Poi, Chum rimane affascinato da u...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FzzZzApaNDa2IxQUWo8x3Rbgs7iW.jpg&w=3840&q=75",
-                "channel": "history-channel"
-            },
-            {
                 "start": "2026-12-16T19:15:00.000000Z",
                 "end": "2026-12-16T20:10:00.000000Z",
                 "title": "Il fuoco di spade",
@@ -3958,60 +2923,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:55:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "Siamo fuori",
-                "description": "in diretta con Carlotta Gallino, Davide Riva e Christian Frapolli",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fsiamo-fuori%2F6.jpg&w=3840&q=75",
-                "channel": "rsi-la1"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Prima Ora",
-                "description": "Porta d'ingresso alla fascia informativa serale della RSI con ospiti e servizi. Notizie di attualità...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fprima-ora%2F5.jpg&w=3840&q=75",
-                "channel": "rsi-la1"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:35:00.000000Z",
-                "title": "Il Quotidiano",
-                "description": "Attualità della Svizzera italiana",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fil-quotidiano%2F5.jpg&w=3840&q=75",
-                "channel": "rsi-la1"
-            },
-            {
-                "start": "2026-12-16T18:35:00.000000Z",
-                "end": "2026-12-16T18:55:00.000000Z",
-                "title": "Zerovero",
-                "description": "Conduce Daiana Crivelli",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fzerovero%2F0.jpg&w=3840&q=75",
-                "channel": "rsi-la1"
-            },
-            {
-                "start": "2026-12-16T18:55:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Meteo regionale",
-                "description": "I colori del tempo",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fmeteo-regionale%2F5.jpg&w=3840&q=75",
-                "channel": "rsi-la1"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:35:00.000000Z",
-                "title": "Telegiornale",
-                "description": "Le notizie di prima serata",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Ftelegiornale%2F6.jpg&w=3840&q=75",
-                "channel": "rsi-la1"
-            },
-            {
                 "start": "2026-12-16T19:35:00.000000Z",
                 "end": "2026-12-16T19:40:00.000000Z",
                 "title": "Meteo",
@@ -4023,10 +2934,10 @@
             {
                 "start": "2026-12-16T19:40:00.000000Z",
                 "end": "2026-12-16T21:40:00.000000Z",
-                "title": "Speciale Crans-Montana: il dolore e la verità",
+                "title": "Crans-Montana: il dolore e la verità",
                 "description": "Verranno proposti due documentari prodotti dalla RTS:I SOPRAVVISSUTI DI CRANS-MONTANA IL TEMPO DELLA...",
                 "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fspeciale-crans-montana-il-dolore-e-la-verita%2F1.jpg&w=3840&q=75",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fcrans-montana-il-dolore-e-la-verita%2F0.jpg&w=3840&q=75",
                 "channel": "rsi-la1"
             },
             {
@@ -4140,7 +3051,7 @@
             {
                 "start": "2026-12-17T04:00:00.000000Z",
                 "end": "2026-12-17T04:20:00.000000Z",
-                "title": "TG Notte (R)",
+                "title": "TG Notte",
                 "description": "Le ultime notizie della giornata",
                 "category": "Categoria non disponibile",
                 "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Ftg-notte%2F5.jpg&w=3840&q=75",
@@ -4158,7 +3069,7 @@
             {
                 "start": "2026-12-17T04:25:00.000000Z",
                 "end": "2026-12-17T04:55:00.000000Z",
-                "title": "Il Quotidiano (R)",
+                "title": "Il Quotidiano",
                 "description": "Attualità della Svizzera italiana",
                 "category": "Categoria non disponibile",
                 "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Fil-quotidiano%2F5.jpg&w=3840&q=75",
@@ -4167,7 +3078,7 @@
             {
                 "start": "2026-12-17T04:55:00.000000Z",
                 "end": "2026-12-17T05:55:00.000000Z",
-                "title": "TG Notte (R)",
+                "title": "TG Notte",
                 "description": "Le ultime notizie della giornata",
                 "category": "Categoria non disponibile",
                 "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F90%2Ftg-notte%2F5.jpg&w=3840&q=75",
@@ -4182,42 +3093,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:30:00.000000Z",
-                "end": "2026-12-16T17:15:00.000000Z",
-                "title": "Private Eyes - Il codice dell'investigatore privato",
-                "description": "Matt Shade, ex giocatore professionista di hockey e padre orgoglioso di una ragazza adolescente, cam...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Fprivate-eyes-il-codice-dell-investigatore-privato%2F0.jpg&w=3840&q=75",
-                "channel": "rsi-la2"
-            },
-            {
-                "start": "2026-12-16T17:15:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Walker, Texas Ranger - Esperimento Alzheimer",
-                "description": "Cordell Walker, un Texas Ranger, combatte il crimine grazie alle sue abilità nelle arti marziali e a...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Fwalker-texas-ranger-esperimento-alzheimer%2F0.png&w=3840&q=75",
-                "channel": "rsi-la2"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:50:00.000000Z",
-                "title": "Le sorelle McLeod - Qualcosa da dimostrare",
-                "description": "Le praterie australiane e i sogni delle donne di Drovers', le sfide quotidiane della gente che vive ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Fle-sorelle-mcleod-qualcosa-da-dimostrare%2F0.jpg&w=3840&q=75",
-                "channel": "rsi-la2"
-            },
-            {
-                "start": "2026-12-16T18:50:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "Modern Family - Questione di gusti",
-                "description": "Le vicende di una grande famiglia non convenzionale di Los Angeles. Jay Pritchett, sorta di patriarc...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Fmodern-family-questione-di-gusti%2F0.png&w=3840&q=75",
-                "channel": "rsi-la2"
-            },
             {
                 "start": "2026-12-16T19:15:00.000000Z",
                 "end": "2026-12-16T19:35:00.000000Z",
@@ -4364,15 +3239,24 @@
             },
             {
                 "start": "2026-12-17T04:00:00.000000Z",
-                "end": "2026-12-17T04:10:00.000000Z",
-                "title": "Repliche informazione",
-                "description": "TG notte (R) + Meteo (R) + Prima Ora (R) + Quotidiano (R) + TG sera (R)",
+                "end": "2026-12-17T04:20:00.000000Z",
+                "title": "TG Notte",
+                "description": "Le ultime notizie della giornata",
                 "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Frepliche-informazione%2F9.jpg&w=3840&q=75",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Ftg-notte%2F5.jpg&w=3840&q=75",
                 "channel": "rsi-la2"
             },
             {
-                "start": "2026-12-17T04:10:00.000000Z",
+                "start": "2026-12-17T04:20:00.000000Z",
+                "end": "2026-12-17T04:25:00.000000Z",
+                "title": "Meteo",
+                "description": "Tutti i colori del tempo",
+                "category": "Categoria non disponibile",
+                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F91%2Fmeteo%2F5.jpg&w=3840&q=75",
+                "channel": "rsi-la2"
+            },
+            {
+                "start": "2026-12-17T04:25:00.000000Z",
                 "end": "2026-12-17T04:30:00.000000Z",
                 "title": "A tutto hockey",
                 "description": "Sintesi",
@@ -4398,24 +3282,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Campionato Primavera Milan-Parma",
-                "description": "Campionato Primavera Milan-Parma",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F63%2Fcampionato-primavera%2F0.jpg&w=3840&q=75",
-                "channel": "sportitalia"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T20:30:00.000000Z",
-                "title": "Speciale Serie C",
-                "description": "Speciale Serie C",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F63%2Fspeciale-serie-c%2F0.jpg&w=3840&q=75",
-                "channel": "sportitalia"
-            },
             {
                 "start": "2026-12-16T20:30:00.000000Z",
                 "end": "2026-12-16T21:00:00.000000Z",
@@ -4462,24 +3328,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T18:16:00.000000Z",
-                "end": "2026-12-16T19:13:00.000000Z",
-                "title": "Kojak(1974)",
-                "description": "Theodore Kojak, detto Theo, è un duro, incorruttibile, calvo ed elegante tenente della polizia dell'...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Flt6sueOPDt721p9nqtpXKa3VZGu.jpg&w=3840&q=75",
-                "channel": "iris"
-            },
-            {
-                "start": "2026-12-16T19:13:00.000000Z",
-                "end": "2026-12-16T20:11:00.000000Z",
-                "title": "Walker texas ranger(1997)",
-                "description": "I texas ranger rappresentano un baluardo di giustizia per tutta la comunità, assediata da criminali ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F2XFBqLWmMem1nImSPCnPVOXH1MF.jpg&w=3840&q=75",
-                "channel": "iris"
-            },
-            {
                 "start": "2026-12-16T20:11:00.000000Z",
                 "end": "2026-12-16T22:11:00.000000Z",
                 "title": "Identita' violate(2004)",
@@ -4524,24 +3372,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:15:00.000000Z",
-                "end": "2026-12-16T18:09:00.000000Z",
-                "title": "Fantozzi - Il ritorno(1996)",
-                "description": "Abbiamo lasciato Fantozzi in Paradiso, ma i suoi guai non sono finiti lì. In Paradiso, infatti, c'è ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fk4WfbmcyIJEW7U5ELt0wgVNr6g.jpg&w=3840&q=75",
-                "channel": "cine-34"
-            },
-            {
-                "start": "2026-12-16T18:09:00.000000Z",
-                "end": "2026-12-16T20:00:00.000000Z",
-                "title": "Matrimonio a Parigi(2011)",
-                "description": "Durante una vacanza in Francia, per far visita al figlio Mirko, un industriale milanese abituato ad ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FoPv8f1rl9XtKqQv8nNIywXsBxuw.jpg&w=3840&q=75",
-                "channel": "cine-34"
-            },
             {
                 "start": "2026-12-16T20:00:00.000000Z",
                 "end": "2026-12-16T21:54:00.000000Z",
@@ -4606,24 +3436,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:35:00.000000Z",
-                "end": "2026-12-16T18:35:00.000000Z",
-                "title": "Piedone l'Africano(1978)",
-                "description": "Un agente nero, proveniente dal Sudafrica per mettersi in contatto con il commissario Rizzo, viene u...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Ffilm_new%2Fp%2F5e78de7bce1e246c511cd4a4%2F5e78de7bce1e246c511cd4a4_b_9_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-movie"
-            },
-            {
-                "start": "2026-12-16T18:35:00.000000Z",
-                "end": "2026-12-16T20:10:00.000000Z",
-                "title": "Ringo del Nebraska(1966)",
-                "description": "Nella fattoria dove convivono in continua tensione Marty Hilmann e la moglie Kay, giunge un giorno i...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fpm3ZeYW6pUaKcHp4oqZo88liLkA.jpg&w=3840&q=75",
-                "channel": "rai-movie"
-            },
-            {
                 "start": "2026-12-16T20:10:00.000000Z",
                 "end": "2026-12-16T22:05:00.000000Z",
                 "title": "Maschi contro femmine(2010)",
@@ -4677,33 +3489,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:01:00.000000Z",
-                "end": "2026-12-16T17:02:00.000000Z",
-                "title": "Transatlantici: Storia e segreti dei giganti del mare",
-                "description": "Il mito del Titanic e' ormai un simbolo, ma da dove si e' originata l'attenzione per questa nave dal...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fo3CpU5HjJOaZttu3Bp5BNQ6NogM.jpg&w=3840&q=75",
-                "channel": "focus"
-            },
-            {
-                "start": "2026-12-16T17:02:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "Guyana",
-                "description": "Nella Guyana nord-orientale, quasi 460 km di costa sfidano l'Oceano Atlantico, dove gli hoatzin, ucc...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F74zhUkze1zePgSelTsmC6oBW7Tg.jpg&w=3840&q=75",
-                "channel": "focus"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T19:27:00.000000Z",
-                "title": "24 ore nella natura",
-                "description": "Nel cuore del Serengeti, un viaggio tra i ritmi della savana africana: predatori, erbivori, uccelli ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fstatic2.mediasetplay.mediaset.it%2FMediaset_Italia_Production_-_Main%2FF314551001000104%2Fmedia%2F19%2F83%2F8b7c7220-1ad7-4d70-a427-fa72c2b74b84%2Fcab8c4ee-5459-4d63-8c5b-098454a33fc9.jpg&w=3840&q=75",
-                "channel": "focus"
-            },
             {
                 "start": "2026-12-16T19:27:00.000000Z",
                 "end": "2026-12-16T20:20:00.000000Z",
@@ -4786,33 +3571,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:50:00.000000Z",
-                "end": "2026-12-16T17:25:00.000000Z",
-                "title": "Affari a quattro ruote",
-                "description": "13' Stagione Ep.4 - Mike va alla ricerca di rottami da trasformare con Edd in auto da sogno.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F93%2Faffari-a-quattro-ruote%2F2.jpg&w=3840&q=75",
-                "channel": "motor-trend"
-            },
-            {
-                "start": "2026-12-16T17:25:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Affari a quattro ruote",
-                "description": "13' Stagione Ep.3 - Mike va alla ricerca di rottami da trasformare con Edd in auto da sogno.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F93%2Faffari-a-quattro-ruote%2F2.jpg&w=3840&q=75",
-                "channel": "motor-trend"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T20:05:00.000000Z",
-                "title": "Affari a quattro ruote Francia",
-                "description": "4' Stagione Ep.8 - Gerry e Aurelien sono pronti ad acquistare, restaurare e rivendere al miglior pre...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F93%2Faffari-a-quattro-ruote-francia%2F5.jpg&w=3840&q=75",
-                "channel": "motor-trend"
-            },
-            {
                 "start": "2026-12-16T20:05:00.000000Z",
                 "end": "2026-12-16T21:15:00.000000Z",
                 "title": "Affari a quattro ruote Francia",
@@ -4857,105 +3615,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:50:00.000000Z",
-                "end": "2026-12-16T16:00:00.000000Z",
-                "title": "Sky Meteo24",
-                "description": "Previsioni meteo dettagliate e sempre aggiornate 24 ore al giorno. Le previsioni regionali, nazional...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F2a13b983-3936-4e0d-a17d-b64d011abb5b%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T16:10:00.000000Z",
-                "title": "TG24 mezz'ora",
-                "description": "Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F20%2Ftg24-mezz-ora%2F1.jpg&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T16:15:00.000000Z",
-                "title": "TG24 Preview",
-                "description": "TG24 Preview",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F1435d750-95d0-4ad2-86df-5a12a9145183%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T16:15:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "TG24 Economia",
-                "description": "L'appuntamento quotidiano con l'approfondimento delle principali notizie economiche della giornata. ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2Fe6241d0c-0dee-4d1c-94c9-fd8d4a434196%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "TG24 mezz'ora",
-                "description": "Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F20%2Ftg24-mezz-ora%2F1.jpg&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Numeri",
-                "description": "Il commento dell’attualità attraverso dati e fact checking. Con Alessandro Marenzi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F89e13fe2-445d-4ea2-a614-fa5a50b6e0da%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:10:00.000000Z",
-                "title": "TG24 mezz'ora",
-                "description": "Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F20%2Ftg24-mezz-ora%2F1.jpg&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T18:10:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "TG24 Preview",
-                "description": "TG24 Preview",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F1435d750-95d0-4ad2-86df-5a12a9145183%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T18:55:00.000000Z",
-                "title": "TG24 mondo",
-                "description": "Ogni giorno il giro del mondo. Come cambiano gli equilibri internazionali, dove stiamo andando e qua...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F20%2Ftg-24-mondo%2F11.jpg&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T18:55:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "TG24 Preview",
-                "description": "TG24 Preview",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F1435d750-95d0-4ad2-86df-5a12a9145183%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:30:00.000000Z",
-                "title": "Ore 20",
-                "description": "Telegiornale in diretta. Le notizie dall'Italia e dal mondo con collegamenti live, approfondimenti e...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fethaneurope.it.imageservice.sky.com%2Fpd-image%2F49fecad2-0545-424d-a0d4-e97561f7a103%2Fbackground%2F600&w=3840&q=75",
-                "channel": "sky-tg24"
-            },
             {
                 "start": "2026-12-16T19:30:00.000000Z",
                 "end": "2026-12-16T19:50:00.000000Z",
@@ -5173,105 +3832,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:55:00.000000Z",
-                "end": "2026-12-16T16:11:00.000000Z",
-                "title": "Dentro la notizia",
-                "description": "Approfondimenti di cronaca, attualita' e molto altro con Gianluigi Nuzzi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fdentro-la-notizia%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T16:11:00.000000Z",
-                "end": "2026-12-16T16:16:00.000000Z",
-                "title": "Tgcom24 - meteo",
-                "description": "Previsioni meteorologiche del territorio italiano, diviso per zone geografiche, dettagliate e costan...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Ftgcom-24-meteo%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T16:16:00.000000Z",
-                "end": "2026-12-16T16:33:00.000000Z",
-                "title": "Dentro la notizia",
-                "description": "Approfondimenti di cronaca, attualita' e molto altro con Gianluigi Nuzzi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fdentro-la-notizia%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T16:33:00.000000Z",
-                "end": "2026-12-16T16:41:00.000000Z",
-                "title": "Dentro la notizia",
-                "description": "Approfondimenti di cronaca, attualita' e molto altro con Gianluigi Nuzzi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fdentro-la-notizia%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T16:41:00.000000Z",
-                "end": "2026-12-16T17:14:00.000000Z",
-                "title": "Dentro la notizia",
-                "description": "Approfondimenti di cronaca, attualita' e molto altro con Gianluigi Nuzzi.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fdentro-la-notizia%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T17:14:00.000000Z",
-                "end": "2026-12-16T17:21:00.000000Z",
-                "title": "Tgcom24 - meteo",
-                "description": "Previsioni meteorologiche del territorio italiano, diviso per zone geografiche, dettagliate e costan...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Ftgcom-24-meteo%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T17:21:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Studio Aperto Live",
-                "description": "Notizie e approfondimenti in diretta sui temi di attualita' quotidiani a cura della redazione giorna...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fstudio-aperto-live%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:58:00.000000Z",
-                "title": "Studio Aperto",
-                "description": "Notizie e approfondimenti in diretta sui temi di attualita' quotidiani a cura della redazione giorna...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fstudio-aperto%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T17:58:00.000000Z",
-                "end": "2026-12-16T18:32:00.000000Z",
-                "title": "Tg4",
-                "description": "Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4. A segu...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Ftg4%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T18:32:00.000000Z",
-                "end": "2026-12-16T18:54:00.000000Z",
-                "title": "10 minuti",
-                "description": "10 minuti focalizzati sui fatti principali della giornata, con interviste e dibattiti sui temi piu' ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2F10-minuti%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
-                "start": "2026-12-16T18:54:00.000000Z",
-                "end": "2026-12-16T19:32:00.000000Z",
-                "title": "Simulcast Canale 5",
-                "description": "Simulcast Canale 5",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10473%2Fsimulcast-canale-5%2F5.jpg&w=3840&q=75",
-                "channel": "tgcom24"
-            },
-            {
                 "start": "2026-12-16T19:32:00.000000Z",
                 "end": "2026-12-16T20:30:00.000000Z",
                 "title": "4 di sera",
@@ -5433,87 +3993,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T16:30:00.000000Z",
-                "title": "TITOLI + TG GIORNO",
-                "description": ",. - ,",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Ftitoli-tg-giorno%2F0.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T16:30:00.000000Z",
-                "end": "2026-12-16T16:33:00.000000Z",
-                "title": "SERA 24 ANTEPRIMA",
-                "description": "Sera 24 in onda: dal lunedì al venerdì dalle 17.30 alle 19.30",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Fsera-24-anteprima%2F0.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T16:33:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "ECONOMIA 24",
-                "description": ",. - ,",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Feconomia-24%2F6.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Sera 24",
-                "description": "Sera 24 in onda: dal lunedì al venerdì dalle 17.30 alle 19.30",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Fsera-24%2F7.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "SERA 24",
-                "description": "Sera 24 in onda: dal lunedì al venerdì dalle 17.30 alle 19.30",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Fsera-24%2F7.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "TG EDIZIONE PRINCIPALE",
-                "description": ",. - ,",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Ftg-edizione-principale%2F0.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T18:46:00.000000Z",
-                "title": "SERA 24 OFF",
-                "description": "Sera 24 in onda: dal lunedì al venerdì dalle 17.30 alle 19.30",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Fsera-24-off%2F0.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T18:46:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "RULLO SPORT 24",
-                "description": ",. - ,",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Frullo-sport-24%2F5.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:27:00.000000Z",
-                "title": "TG LIS + SERA 24",
-                "description": ",. - ,",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F4%2Ftg-lis-sera-24%2F0.jpg&w=3840&q=75",
-                "channel": "rai-news-24"
-            },
             {
                 "start": "2026-12-16T19:27:00.000000Z",
                 "end": "2026-12-16T19:30:00.000000Z",
@@ -5757,132 +4236,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:50:00.000000Z",
-                "end": "2026-12-16T16:10:00.000000Z",
-                "title": "Lo straordinario mondo di Gumball",
-                "description": "Gumball prima dimentica di riconsegnare un DVD preso in affitto e poi lo distrugge inavvertitamente.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FgmO3aezFgDcrhcymhNSJLGZ3CT.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T16:20:00.000000Z",
-                "title": "Lo straordinario mondo di Gumball",
-                "description": "Gumball è un simpatico gatto blu combina-guai che ogni giorno vive straordinarie avventure assieme a...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FgmO3aezFgDcrhcymhNSJLGZ3CT.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T16:20:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "Big Nate",
-                "description": "Nate spera di fare colpo su Jenny con un record mondiale, ma stenta a trovare un'impresa che valoriz...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FtVsR46n00lZyJRndrxPy9WOWzdt.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T17:20:00.000000Z",
-                "title": "Big Nate",
-                "description": "Un critico d'arte insinua dei dubbi nella mente di Nate sul suo talento di artista. Nell'immaginazio...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FtVsR46n00lZyJRndrxPy9WOWzdt.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T17:20:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Lo straordinario mondo di Gumball",
-                "description": "Gumball è un simpatico gatto blu combina-guai che ogni giorno vive straordinarie avventure assieme a...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FgmO3aezFgDcrhcymhNSJLGZ3CT.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:50:00.000000Z",
-                "title": "Lo straordinario mondo di Gumball",
-                "description": "Gumball è un simpatico gatto blu combina-guai che ogni giorno vive straordinarie avventure assieme a...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FgmO3aezFgDcrhcymhNSJLGZ3CT.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T17:50:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Teen Titans Go!",
-                "description": "La Justice League organizza un altro talent show, ma stavolta sono loro ad affrontare i Titans. Robi...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d817ce1e246c511cb682_b_8_rs_600.png&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "Teen Titans Go!",
-                "description": "Nonostante la Justice League sembri avere la meglio nella competizione, Bibi riesce a ribaltare la s...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d817ce1e246c511cb682_b_8_rs_600.png&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T18:25:00.000000Z",
-                "title": "Teen Titans Go!",
-                "description": "...audio persi - I Teen Titans anziani ascoltano la canzone dei B.E.R per fare un salto nella dimens...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d817ce1e246c511cb682_b_8_rs_600.png&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T18:25:00.000000Z",
-                "end": "2026-12-16T18:40:00.000000Z",
-                "title": "Teen Titans Go!",
-                "description": "Aiutati da un Minatore, i Teen Titans riescono a recuperare il file audio dei B.E.R che il Minatore ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d817ce1e246c511cb682_b_8_rs_600.png&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T18:40:00.000000Z",
-                "end": "2026-12-16T18:50:00.000000Z",
-                "title": "Teen Titans Go!",
-                "description": "I Titans, durante la ricerca del secondo file audio, si imbattono in una tartaruga rimasta bloccata ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d817ce1e246c511cb682_b_8_rs_600.png&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T18:50:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Adventure Time: Missioni Leggendarie(2026)",
-                "description": "Senza volerlo Finn e Jake scatenano l'ira dello Spirito dei Dolci, mettendo cosi' in pericolo tutto ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fl75H7ymGd96jPWdIjvOXW0qvEM4.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "Adventure Time: Missioni Leggendarie(2026)",
-                "description": "Marceline, Gommarosa e la Principessa dello Spazio Bitorzolo si riuniscono a casa di Lady Iridella p...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fl75H7ymGd96jPWdIjvOXW0qvEM4.jpg&w=3840&q=75",
-                "channel": "boing"
-            },
-            {
-                "start": "2026-12-16T19:15:00.000000Z",
-                "end": "2026-12-16T19:25:00.000000Z",
-                "title": "Teen Titans Go!",
-                "description": "I Titans trovano l'ultimo file audio, ma dovranno superare un gioco musicale per poterlo prendere.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d817ce1e246c511cb682_b_8_rs_600.png&w=3840&q=75",
-                "channel": "boing"
-            },
             {
                 "start": "2026-12-16T19:25:00.000000Z",
                 "end": "2026-12-16T19:35:00.000000Z",
@@ -6307,132 +4660,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T16:25:00.000000Z",
-                "title": "Be Cool, Scooby-Doo!",
-                "description": "1' Stagione Ep.10 - In cucina con lo Yeti - Un vecchio amico della gang ha aperto un ristorante, ma ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcbX2t9bg9rhpmABQYI5tLbxT3xD.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T16:25:00.000000Z",
-                "end": "2026-12-16T16:40:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.34 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T16:40:00.000000Z",
-                "end": "2026-12-16T16:55:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.35 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T16:55:00.000000Z",
-                "end": "2026-12-16T17:05:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.36 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T17:05:00.000000Z",
-                "end": "2026-12-16T17:20:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.37 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T17:20:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Mr. Bean(1990)",
-                "description": "3' Stagione Ep.20 - L'agente immobiliare - Quando Mr Bean è sfrattato, fa del suo meglio per far fal...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fl8c5FBiuO9MPzAyHQ3eMMmOmTxZ.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:45:00.000000Z",
-                "title": "Mr. Bean(1990)",
-                "description": "3' Stagione Ep.21 - Been Skater - Mr. Bean sostituisce il suo skateboard con uno scooter elettrico p...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fl8c5FBiuO9MPzAyHQ3eMMmOmTxZ.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T17:45:00.000000Z",
-                "end": "2026-12-16T17:55:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.38 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T17:55:00.000000Z",
-                "end": "2026-12-16T18:05:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.39 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T18:05:00.000000Z",
-                "end": "2026-12-16T18:20:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.40 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T18:20:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.41 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T18:45:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "2' Stagione Ep.42 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T18:45:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "Il barbiere pasticciere",
-                "description": "1' Stagione Ep.12 - Le divertenti avventure del barbiere più talentuoso del mondo, una fetta di pane...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F632892a768e40ac4d7ac47b2_b_5_rs_600.png&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
-                "start": "2026-12-16T19:15:00.000000Z",
-                "end": "2026-12-16T19:25:00.000000Z",
-                "title": "Il barbiere pasticciere",
-                "description": "5' Stagione Ep.2 - Una fetta di pane è il barbiere più talentuoso del mondo.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F632892a768e40ac4d7ac47b2_b_5_rs_600.png&w=3840&q=75",
-                "channel": "k2"
-            },
-            {
                 "start": "2026-12-16T19:25:00.000000Z",
                 "end": "2026-12-16T19:45:00.000000Z",
                 "title": "Il barbiere pasticciere",
@@ -6702,195 +4929,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T16:10:00.000000Z",
-                "title": "Mermaid Magic",
-                "description": "Lo scontro finale con Barbarossa è arrivato e Merlinda si prepara alla battaglia insieme a Tyler, Ce...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FeqtvrMoYasWUn6O04z0SRZGfX4r.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T16:15:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:15:00.000000Z",
-                "end": "2026-12-16T16:25:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:25:00.000000Z",
-                "end": "2026-12-16T16:35:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:35:00.000000Z",
-                "end": "2026-12-16T16:40:00.000000Z",
-                "title": "Rabbids Invasion",
-                "description": "Quando un normale Rabbid ingerisce una strana bevanda energetica, si trasforma in un gigante incontr...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvytcYJFiVlp3tVUIfjSRHcSTfS.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:40:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "Rabbids Invasion",
-                "description": "Mad Rabbids decide di occupare la toilet del sottomarino per poter giocare in pace ai suoi videogioc...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvytcYJFiVlp3tVUIfjSRHcSTfS.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T16:55:00.000000Z",
-                "title": "Rabbids Invasion",
-                "description": "Un gruppo di scontrosi Bgdud attacca il sottomarino e rimpicciolisce tutti i Rabbids. Mini-Mad Rabbi...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvytcYJFiVlp3tVUIfjSRHcSTfS.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T16:55:00.000000Z",
-                "end": "2026-12-16T17:05:00.000000Z",
-                "title": "Rabbids Invasion",
-                "description": "Anche nel sottomarino è arrivato il Natale. Durante il cenone sembra regnare la pace e la tranquilli...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvytcYJFiVlp3tVUIfjSRHcSTfS.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T17:05:00.000000Z",
-                "end": "2026-12-16T17:10:00.000000Z",
-                "title": "Rabbids Invasion",
-                "description": "Jungle Rabbid viene scaricato su un'isola deserta dai suoi compagni Rabbids che non riescono più a s...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvytcYJFiVlp3tVUIfjSRHcSTfS.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T17:10:00.000000Z",
-                "end": "2026-12-16T17:20:00.000000Z",
-                "title": "Rabbids Invasion",
-                "description": "Bridget Barnes è erroneamente convinta che il Presidente sia stato rapito dai Rabbids. Così invia un...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcvytcYJFiVlp3tVUIfjSRHcSTfS.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T17:20:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Mortina",
-                "description": "È Halloween e Mortina e gli amici si stanno preparando per dolcetto o scherzetto quando Mesto scompa...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcRmrAO4asHgfmpNa0mAeeyvbBkk.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:40:00.000000Z",
-                "title": "Mortina",
-                "description": "È la Vigilia di Natale, ma solo Nora e Leo sono entusiasti. A Villa Decadente, infatti, il Natale no...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcRmrAO4asHgfmpNa0mAeeyvbBkk.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T17:40:00.000000Z",
-                "end": "2026-12-16T17:55:00.000000Z",
-                "title": "Mortina",
-                "description": "Qualcuno si è intrufolato nella tenuta di Villa Decadente. Cartacce di merendina, uno skateboard, un...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FcRmrAO4asHgfmpNa0mAeeyvbBkk.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T17:55:00.000000Z",
-                "end": "2026-12-16T18:05:00.000000Z",
-                "title": "Gli Sgraffignoli - L'Anello Perduto",
-                "description": "Arietta si offre di aiutare Tom a recuperare l'anello della nonna, finito nello scarico del lavandin...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F35%2Fgli-sgraffignoli-l-anello-perduto%2F0.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T18:05:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "Gli Sgraffignoli - Del Sano Riposo",
-                "description": "Nel tentativo di sistemare sempre tutto da solo per aiutare la comunità, Pod è impegnato su tutti i ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F35%2Fgli-sgraffignoli-del-sano-riposo%2F0.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "Gli Sgraffignoli - La Grappiglia",
-                "description": "Arietta, Yuna e Gurnard devono imparare una tecnica di arrampicata degli Sgraffignoli: la Grappiglia...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F35%2Fgli-sgraffignoli-la-grappiglia%2F0.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T18:35:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T18:35:00.000000Z",
-                "end": "2026-12-16T18:45:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T18:45:00.000000Z",
-                "end": "2026-12-16T18:50:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T18:50:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Prova a non ridere",
-                "description": "Battute e freddure, dall'umorismo tanto leggero quanto irresistibile. Enigmi, indovinelli, barzellet...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F4HVqONOJJJayKKBRiRdTaklZxmY.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:25:00.000000Z",
-                "title": "Scuola Di Danza - I Ragazzi Dell'Opera - Il Cuore Batte Al Suo Ritmo",
-                "description": "Gli allievi della scuola si stanno preparando per la lezione dimostrativa. Daniela ha un colpo di fu...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F35%2Fscuola-di-danza-i-ragazzi-dell-opera-il-cuore-batte-al-suo-ritmo%2F0.jpg&w=3840&q=75",
-                "channel": "rai-gulp"
-            },
             {
                 "start": "2026-12-16T19:25:00.000000Z",
                 "end": "2026-12-16T19:50:00.000000Z",
@@ -7224,177 +5262,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T15:50:00.000000Z",
-                "title": "Masha e Orso",
-                "description": "Masha e Orso pedalano fino all'Hotel Gran Lusso e incontrano Timon e il suo fratellino Max. Più che ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FmZmxNM7XMMT1QroznAQWmRf7duP.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T15:50:00.000000Z",
-                "end": "2026-12-16T16:00:00.000000Z",
-                "title": "Le storie di paura di Masha",
-                "description": "Masha racconta la terribile paura di un bimbo quando i genitori gli annunciano l'arrivo di una nuova...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FtslsnwPeHEtQkIpuLwKe6R9LnKw.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T16:15:00.000000Z",
-                "title": "La Posta Di Yoyo 2026 - Caccia Al Francobollo",
-                "description": "Lallo ha ricevuto in regalo un album di francobolli e sta cercando uno speciale francobollo di grand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F28%2Fla-posta-di-yoyo%2F0.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T16:15:00.000000Z",
-                "end": "2026-12-16T16:30:00.000000Z",
-                "title": "L'Albero Azzurro 2026 - Uno Strano Rumore Nel Bosco",
-                "description": "Dodò e Zarina sentono un rumore strano venire dal bosco… ma tra suggestioni, finti pericoli, e buffi...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F28%2Fl-albero-azzurro%2F0.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T16:30:00.000000Z",
-                "end": "2026-12-16T16:45:00.000000Z",
-                "title": "L'Albero Azzurro 2025 - Grugno, L'Essere Più Arrabbiato Dell'Universo",
-                "description": "Dodò vuole conoscere l'essere più rabbioso dell'Universo, Grugno, abitante del pianeta Rabbione! Cer...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F28%2Fl-albero-azzurro%2F0.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T16:45:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "Peppa Pig",
-                "description": "Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d824ce1e246c511cb6c1_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T16:55:00.000000Z",
-                "title": "Peppa Pig",
-                "description": "Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d824ce1e246c511cb6c1_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T16:55:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "Peppa Pig",
-                "description": "Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F28%2Fpeppa-pig-daddy-pig-s-office%2F0.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T17:05:00.000000Z",
-                "title": "Peppa Pig",
-                "description": "Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d824ce1e246c511cb6c1_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:05:00.000000Z",
-                "end": "2026-12-16T17:10:00.000000Z",
-                "title": "Peppa Pig",
-                "description": "Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d824ce1e246c511cb6c1_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:10:00.000000Z",
-                "end": "2026-12-16T17:15:00.000000Z",
-                "title": "Peppa Pig",
-                "description": "Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinand...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d824ce1e246c511cb6c1_b_8_rs_600.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:15:00.000000Z",
-                "end": "2026-12-16T17:25:00.000000Z",
-                "title": "Carletto",
-                "description": "Anche nelle giornate più serene le manovre del traffico aereo negli aeroporti possono essere complic...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F2b1zsY2jctLmiWxHC17e1v0i2Ju.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:25:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Carletto",
-                "description": "Carletto trova un modo molto originale per sfuggire alle proprie malefatte, dare la colpa... a qualc...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F2b1zsY2jctLmiWxHC17e1v0i2Ju.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:40:00.000000Z",
-                "title": "Carletto",
-                "description": "Carletto si fa male durante un gioco e, convinto di avere una frattura immaginaria, si lascia curare...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F2b1zsY2jctLmiWxHC17e1v0i2Ju.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T17:40:00.000000Z",
-                "end": "2026-12-16T18:05:00.000000Z",
-                "title": "Bastoncino",
-                "description": "Dal libro di Julia Donaldson, illustrato da Axel Scheffler, il team di Michael Rose, che ha prodotto...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F28%2Fbastoncino%2F0.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T18:05:00.000000Z",
-                "end": "2026-12-16T18:30:00.000000Z",
-                "title": "Paddington e la letterina dispersa",
-                "description": "La letterina scritta da Jonathan a Babbo Natale finisce per errore in Perù. Paddington, il simpatico...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F28%2Fpaddington-e-la-letterina-dispersa%2F4.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T18:30:00.000000Z",
-                "end": "2026-12-16T18:35:00.000000Z",
-                "title": "Team Nuggets - Una classe scatenata!",
-                "description": "Karla porta a scuola un girino e questo fa partire una discussione su come nascono i bambini. La mae...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Feu0Pgpprz5k6L0e2jlIlyCSSG14.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T18:35:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Iron Man e i suoi fantastici amici",
-                "description": "Quando Ultron trasforma Visione in un bambino, gli Iron Amici devono recuperare il dispositivo per f...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FtHWW3xDD49UZuoirqzUQT046dWi.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:20:00.000000Z",
-                "title": "Topolino - La casa del divertimento",
-                "description": "Pippo ci mette più di Paperino e Topolino per imparare i passi di danza classica. I nipoti di Re Pic...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FhxqHRGVwpqn8p0rZqn31IZEupIc.jpg&w=3840&q=75",
-                "channel": "rai-yoyo"
-            },
             {
                 "start": "2026-12-16T19:20:00.000000Z",
                 "end": "2026-12-16T19:25:00.000000Z",
@@ -8044,141 +5911,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T15:55:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "1' Stagione Ep.9 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T15:55:00.000000Z",
-                "end": "2026-12-16T16:10:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "1' Stagione Ep.10 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T16:25:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "1' Stagione Ep.11 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T16:25:00.000000Z",
-                "end": "2026-12-16T16:50:00.000000Z",
-                "title": "Mega Game DinsiemE",
-                "description": "1' Stagione Ep.12 - I DinsiemE devono affrontare una nuova sfida per fermare il piano diabolico dei ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F49%2Fmega-game-dinsieme%2F6.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T16:50:00.000000Z",
-                "end": "2026-12-16T17:20:00.000000Z",
-                "title": "Mega Game DinsiemE",
-                "description": "1' Stagione Ep.13 - I DinsiemE devono affrontare una nuova sfida per fermare il piano diabolico dei ...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F49%2Fmega-game-dinsieme%2F6.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T17:20:00.000000Z",
-                "end": "2026-12-16T17:30:00.000000Z",
-                "title": "Super Wings!",
-                "description": "Un allegro jet e i suoi amici cercano soluzioni pacifiche ai problemi che incontrano, mentre consegn...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FvwgC68MFTgrLaTBaXFnsVAb6y1W.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T17:30:00.000000Z",
-                "end": "2026-12-16T17:45:00.000000Z",
-                "title": "Super Wings!",
-                "description": "Un allegro jet e i suoi amici cercano soluzioni pacifiche ai problemi che incontrano, mentre consegn...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FvwgC68MFTgrLaTBaXFnsVAb6y1W.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T17:45:00.000000Z",
-                "end": "2026-12-16T17:55:00.000000Z",
-                "title": "Piggy Builders - Maialini costruttori",
-                "description": "1' Stagione Ep.2 - Le avventure di tre simpatici maialini appassionati di costruzioni.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F49%2Fpiggy-builders-maialini-costruttori%2F0.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T17:55:00.000000Z",
-                "end": "2026-12-16T18:10:00.000000Z",
-                "title": "Piggy Builders - Maialini costruttori",
-                "description": "1' Stagione Ep.3 - Le avventure di tre simpatici maialini appassionati di costruzioni.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F49%2Fpiggy-builders-maialini-costruttori%2F0.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T18:10:00.000000Z",
-                "end": "2026-12-16T18:25:00.000000Z",
-                "title": "Piggy Builders - Maialini costruttori",
-                "description": "1' Stagione Ep.4 - Le avventure di tre simpatici maialini appassionati di costruzioni.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F49%2Fpiggy-builders-maialini-costruttori%2F0.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T18:25:00.000000Z",
-                "end": "2026-12-16T18:35:00.000000Z",
-                "title": "Super Wings!",
-                "description": "Un allegro jet e i suoi amici cercano soluzioni pacifiche ai problemi che incontrano, mentre consegn...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FvwgC68MFTgrLaTBaXFnsVAb6y1W.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T18:35:00.000000Z",
-                "end": "2026-12-16T18:50:00.000000Z",
-                "title": "Super Wings!",
-                "description": "Un allegro jet e i suoi amici cercano soluzioni pacifiche ai problemi che incontrano, mentre consegn...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2FvwgC68MFTgrLaTBaXFnsVAb6y1W.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T18:50:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "1' Stagione Ep.12 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T19:15:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "1' Stagione Ep.13 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
-                "start": "2026-12-16T19:15:00.000000Z",
-                "end": "2026-12-16T19:25:00.000000Z",
-                "title": "Alvinnn!!! And the Chipmunks",
-                "description": "1' Stagione Ep.14 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Sevill...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d870ce1e246c511cb823_b_4_rs_600.jpg&w=3840&q=75",
-                "channel": "frisbee"
-            },
-            {
                 "start": "2026-12-16T19:25:00.000000Z",
                 "end": "2026-12-16T19:35:00.000000Z",
                 "title": "Grizzy e i Lemming",
@@ -8484,78 +6216,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T15:45:00.000000Z",
-                "end": "2026-12-16T16:10:00.000000Z",
-                "title": "Paw Patrol",
-                "description": "Dopo una divertente partita a frisbee con il suo amico spaziale, Rubble vuole fare un sonnellino. //...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Ffilm_new%2Fp%2F5e78d9eece1e246c511cbeec%2F5e78d9eece1e246c511cbeec_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T16:10:00.000000Z",
-                "end": "2026-12-16T16:40:00.000000Z",
-                "title": "Rubble & Crew",
-                "description": "La Ranger Rose chiede ai cuccioli di riparare il ponte dell'Isola delle Orse, ma prima devono sistem...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F5SWWe369D4Fjs2RDVhMagNJLlps.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T16:40:00.000000Z",
-                "end": "2026-12-16T17:10:00.000000Z",
-                "title": "Rubble & Crew",
-                "description": "C'è il nuovo film di Super Scoiattolo Trottolo al cinema! Ma Speed Meister combina un disastro e i c...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F5SWWe369D4Fjs2RDVhMagNJLlps.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T17:10:00.000000Z",
-                "end": "2026-12-16T17:35:00.000000Z",
-                "title": "Blaze e le megamacchine",
-                "description": "È Halloween ad Axle City e quando Blaze e la sorellina Sparkle sentono parlare di un magico tesoro \"...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F6%2Fblaze-e-le-megamacchine%2F6.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T17:35:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Blaze e le megamacchine",
-                "description": "Blaze e Aj partecipano a una gara di pupazzi di neve. Quando una gigantesca palla di neve li fa roto...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F6%2Fblaze-e-le-megamacchine%2F6.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T18:15:00.000000Z",
-                "title": "Chi ha sfidato Ninna e Matti?",
-                "description": "Ninna e Matti, assieme ai loro amici, sono pronti ad affrontare tutte le esilaranti challenge propos...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F6%2Fchi-ha-sfidato-ninna-e-matti%2F5.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T18:15:00.000000Z",
-                "end": "2026-12-16T18:40:00.000000Z",
-                "title": "Chi ha sfidato Ninna e Matti?",
-                "description": "Ninna e Matti, assieme ai loro amici, sono pronti ad affrontare tutte le esilaranti challenge propos...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F6%2Fchi-ha-sfidato-ninna-e-matti%2F5.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
-            {
-                "start": "2026-12-16T18:40:00.000000Z",
-                "end": "2026-12-16T20:20:00.000000Z",
-                "title": "Rock Dog(2016)",
-                "description": "Quando una radio che cade dal cielo cade nelle sue zampe, lo sbalordito Bodi, un mastino tibetano, l...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Ffilm_new%2Fr%2F604fac5a71e2256c6c795ffc%2F604fac5a71e2256c6c795ffc_b_3_rs_600.jpg&w=3840&q=75",
-                "channel": "cartoonito"
-            },
             {
                 "start": "2026-12-16T20:20:00.000000Z",
                 "end": "2026-12-16T20:25:00.000000Z",
@@ -9115,78 +6775,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T15:42:00.000000Z",
-                "end": "2026-12-16T16:12:00.000000Z",
-                "title": "Miraculous - Le Storie di Ladybug e Chat Noir",
-                "description": "Quando Parigi è in pericolo, Marinette diventa Ladybug. Non sa che Adrien, il compagno di scuola che...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d828ce1e246c511cb6d1_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T16:12:00.000000Z",
-                "end": "2026-12-16T16:42:00.000000Z",
-                "title": "Miraculous - Le Storie di Ladybug e Chat Noir",
-                "description": "Quando Parigi è in pericolo, Marinette diventa Ladybug. Non sa che Adrien, il compagno di scuola che...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d828ce1e246c511cb6d1_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T16:42:00.000000Z",
-                "end": "2026-12-16T17:12:00.000000Z",
-                "title": "Miraculous - Le Storie di Ladybug e Chat Noir",
-                "description": "Quando Parigi è in pericolo, Marinette diventa Ladybug. Non sa che Adrien, il compagno di scuola che...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Fserie%2F5e78d828ce1e246c511cb6d1_b_2_rs_600.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T17:12:00.000000Z",
-                "end": "2026-12-16T17:42:00.000000Z",
-                "title": "iCarly",
-                "description": "Dopo che Freddie le salva la vita, Carly inizia a provare sentimenti per lui.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fu3rph1KVUOKbOtrPIgCb27H08Fy.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T17:42:00.000000Z",
-                "end": "2026-12-16T18:12:00.000000Z",
-                "title": "iCarly",
-                "description": "Sam torna ai concorsi di bellezza per affrontare una storica rivale e convince Carly a partecipare.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2Fu3rph1KVUOKbOtrPIgCb27H08Fy.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T18:12:00.000000Z",
-                "end": "2026-12-16T18:42:00.000000Z",
-                "title": "Henry Danger",
-                "description": "Quando rubano la borsa della mamma di Henry, Capitan Man si trasferisce da loro per proteggerli. Fin...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T18:42:00.000000Z",
-                "end": "2026-12-16T19:12:00.000000Z",
-                "title": "Henry Danger",
-                "description": "Un raggio dei sogni di un villain intrappola Henry in uno stato onirico caotico. Solo Charlotte pu&#...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
-                "start": "2026-12-16T19:12:00.000000Z",
-                "end": "2026-12-16T19:42:00.000000Z",
-                "title": "I Thunderman",
-                "description": "Hank porta a casa il Thunder Van per permettere a Phoebe di iniziare l’addestramento.",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw780%2F7Z4mwfQGoARtNxxQEPp5hKNclJi.jpg&w=3840&q=75",
-                "channel": "super"
-            },
-            {
                 "start": "2026-12-16T19:42:00.000000Z",
                 "end": "2026-12-16T20:12:00.000000Z",
                 "title": "I Thunderman",
@@ -9394,33 +6982,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "Playlist Pinocchio",
-                "description": "Playlist Pinocchio",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F462%2Fplaylist-pinocchio%2F0.jpg&w=3840&q=75",
-                "channel": "deejay-tv"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T19:00:00.000000Z",
-                "title": "50 Songs",
-                "description": "Le 50 canzoni piu' suonate da Radio DEEJAY",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F462%2F50-songs%2F5.jpg&w=3840&q=75",
-                "channel": "deejay-tv"
-            },
-            {
-                "start": "2026-12-16T19:00:00.000000Z",
-                "end": "2026-12-16T20:00:00.000000Z",
-                "title": "Deejay Good Times",
-                "description": "I videoclip originali degli anni 70, 80, 90 selected by Gianluca Costella",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F462%2Fdeejay-good-times%2F5.jpg&w=3840&q=75",
-                "channel": "deejay-tv"
-            },
-            {
                 "start": "2026-12-16T20:00:00.000000Z",
                 "end": "2026-12-16T21:00:00.000000Z",
                 "title": "Say Waaad?",
@@ -9457,24 +7018,6 @@
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
             {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T18:00:00.000000Z",
-                "title": "Password",
-                "description": "Password. Magazine di attualita' e costume del drive time pomeridiano. La migliore musica di RTL 102...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F6885%2Fpassword%2F0.jpg&w=3840&q=75",
-                "channel": "rtl-102.5-tv"
-            },
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T20:00:00.000000Z",
-                "title": "Protagonisti",
-                "description": "Protagonisti. Il miglior modo per tornare a casa in compagnia. La fine della giornata e' scandita da...",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F6885%2Fprotagonisti%2F0.jpg&w=3840&q=75",
-                "channel": "rtl-102.5-tv"
-            },
-            {
                 "start": "2026-12-16T20:00:00.000000Z",
                 "end": "2026-12-16T23:00:00.000000Z",
                 "title": "Suite 102.5",
@@ -9510,15 +7053,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T18:00:00.000000Z",
-                "end": "2026-12-16T20:00:00.000000Z",
-                "title": "Radio Italia hit",
-                "description": "I migliori brani della settimana",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F19%2Fradio-italia-hit%2F10.jpg&w=3840&q=75",
-                "channel": "radioitaliatv"
-            },
             {
                 "start": "2026-12-16T20:00:00.000000Z",
                 "end": "2026-12-16T22:00:00.000000Z",
@@ -9582,24 +7116,6 @@
         "logo": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2Floghi%2Fb%2F%2F524.png&w=128&q=75",
         "m3uLink": "http://tvit.leicaflorianrobert.dev/canale5/stream.m3u8",
         "programs": [
-            {
-                "start": "2026-12-16T16:00:00.000000Z",
-                "end": "2026-12-16T17:00:00.000000Z",
-                "title": "Terra di nessuno",
-                "description": "Interagisci con noi al +39 366 663 44 66",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10616%2Fterra-di-nessuno%2F3.jpg&w=3840&q=75",
-                "channel": "radiofreccia"
-            },
-            {
-                "start": "2026-12-16T17:00:00.000000Z",
-                "end": "2026-12-16T20:00:00.000000Z",
-                "title": "Rebel Yell",
-                "description": "Interagisci con noi al +39 366 663 44 66",
-                "category": "Categoria non disponibile",
-                "poster": "https://guidatv.org/_next/image?url=https%3A%2F%2Fimg-guidatv.org%2F10616%2Frebel-yell%2F3.jpg&w=3840&q=75",
-                "channel": "radiofreccia"
-            },
             {
                 "start": "2026-12-16T20:00:00.000000Z",
                 "end": "2026-12-16T23:00:00.000000Z",
